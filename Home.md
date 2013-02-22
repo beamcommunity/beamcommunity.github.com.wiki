@@ -11,12 +11,15 @@ The most important step now is to create ideas for your projects. Here is an exa
 ### Project title
 Brief explanation: A few sentences describing the problem to solved.
 
-Expected results: What should the student have been able to produce at the end of the project. This includes things like tests and documentation.
+Expected results: What should the student have been able to produce at
+the end of the project. This includes things like tests and documentation.
 
-Knowledge prerequisites: If a student needs to know something to be able to complete the project, be sure to list it.
+Knowledge prerequisites: If a student needs to know something to be able
+to complete the project, be sure to list it.
 
-Mentor: Add your name if you are developer who is willing to be a primary or secondary mentor for the project.
-If you are not a developer but have a good idea for a proposal, get in contact with relevant developers first.
+Mentor: Add your name if you are developer who is willing to be a primary
+or secondary mentor for the project. If you are not a developer but have
+a good idea for a proposal, get in contact with relevant developers first.
 ```
 
 Both quantity and quality are important so we need to find a good balance. The wiki has moderated access, you can only edit it if you have access to the repository. In case you have ideas for your own project, please [e-mail the google groups](https://groups.google.com/d/forum/beam-community) with your project details.

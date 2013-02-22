@@ -4,7 +4,7 @@ Welcome to the BEAM Community. In this page, we will list projects (alphabetical
 * [Elixir](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 * Zotonic - Zotonic is a high speed, real-time web framework and content management system
 
-## Instruction for projects owners
+## Instructions for projects owners
 
 The most important step now is to create ideas for your projects. Here is an example of a template, [also used as basis by the Clojure community](http://dev.clojure.org/display/community/Project+Ideas):
 

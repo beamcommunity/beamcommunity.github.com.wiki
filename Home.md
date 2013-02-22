@@ -1,7 +1,6 @@
-Welcome to the BEAM Community. In this page, we will list projects involved in the BEAM community.
+Welcome to the BEAM Community. In this page, we will list projects alphabetically willing to participate in the Google Summer of Code. Click on the project below to see all ideas related to that project:
 
-## Projects
-
+* [Elixir](Project: Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 
 ## Instruction for projects owners
 

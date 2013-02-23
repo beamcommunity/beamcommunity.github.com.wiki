@@ -4,7 +4,7 @@ Ideas are listed in no particular order.
 
 ### Idea #1:  DDFS improvements
 
-Brief explanation:  There are a couple of important improvements to DDFS that are pending.  There are described at [DDFS Evolution](https://github.com/discoproject/disco/wiki/DDFS-Evolution).  In brief, these involve adding rebalancing to DDFS, and extending DDFS liveness monitoring to the disk level.
+Brief explanation:  There are a couple of important improvements to DDFS that are pending.  They are described at [DDFS Evolution](https://github.com/discoproject/disco/wiki/DDFS-Evolution).  In brief, these involve adding rebalancing to DDFS, and extending DDFS liveness monitoring to the disk level.
 
 Expected results:  Either or both the above features, with an accompanying test suite (see below for DDFS testing).
 

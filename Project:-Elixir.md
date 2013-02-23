@@ -4,7 +4,7 @@
 
 Ideas are listed in no particular order.
 
-## Idea #1: Process monitoring
+### Idea #1: Process monitoring
 
 Brief explanation: Elixir is built on top of the Actor paradigm, where any Elixir code is running inside an Actor and messages are being exchanged in between them. The goal of this project is to provide a set of modern tools that run in the browser that allows developers to inspect the Actors running, their activity and possible trace the messages exchange in between them.
 

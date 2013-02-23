@@ -32,6 +32,8 @@ This project would explore techniques to sandbox the Disco worker process in a m
 
 An alternative could be to provide a specialized Disco worker that uses the Google Native Client framework to sandbox.
 
+Expected results:  A prototype of a portable sandboxed Disco worker.
+
 Knowledge prerequisites:  Operating systems, security.
 
 Mentors:  Prashanth Mundkur, Ville Tuulos
@@ -39,6 +41,10 @@ Mentors:  Prashanth Mundkur, Ville Tuulos
 ### Idea #4:  Property testing of the pipelined job scheduler
 
 Brief explanation:  The new Disco job scheduler was explicitly written in a way to make it easy to test with Erlang's property testing tools like Proper/Triq/Quickcheck.  There are already some basic tests for low-level functionality.  This project would create property tests that eventually cover the entire pipeline scheduling code.
+
+There are other areas of Disco that could also benefit from modularized property testing that the applicant could choose to work on.
+
+Expected results:  A property-testing test suite.
 
 Knowledge prerequisites:  Erlang.
 
@@ -51,6 +57,8 @@ Brief explanation:  The current mechanism of allocating tasks to cluster nodes u
 There are two components for this project: (a) infer or extract the current cluster network topology while requiring the absolute minimum of user-configuration (ideally none), and (b) exploiting this network topology in a new task allocator algorithm that minimizes network impact of task allocations.
 
 A stretch goal would be to also use this topology in DDFS to minimize network impact of replication and improving replica placement to handle rack-level outages.
+
+Expected results:  A prototype for an improved network-aware task scheduler.
 
 Knowledge prerequisites:  Networking, Erlang.
 

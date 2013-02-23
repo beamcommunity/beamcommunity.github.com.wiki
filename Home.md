@@ -1,6 +1,6 @@
 Welcome to the BEAM Community. In this page, we will list projects (alphabetically) willing to participate in the Google Summer of Code. Click on the project below to see all ideas related to that project:
 
-* Disco - Disco is a distributed computing framework based on the MapReduce paradigm
+* [Disco](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Disco) - Disco is a distributed computing framework based on the MapReduce paradigm
 * [Elixir](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 * [Zotonic](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system
 

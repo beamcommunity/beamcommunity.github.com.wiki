@@ -2,7 +2,7 @@ Welcome to the BEAM Community. In this page, we will list projects (alphabetical
 
 * Disco - Disco is a distributed computing framework based on the MapReduce paradigm
 * [Elixir](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
-* [Zotonic](http://zotonic.com) - Zotonic is a high speed, real-time web framework and content management system
+* [Zotonic](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system
 
 ## Looking for mentors
 

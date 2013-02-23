@@ -1,5 +1,3 @@
-## Elixir
-
 * Website: http://elixir-lang.org/
 * Responsible: José Valim (jose.valim at gmail)
 * Notes: most ideas here requires only basic Elixir knowledge and the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) is a good starting point

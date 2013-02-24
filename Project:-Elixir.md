@@ -20,6 +20,16 @@ Brief explanation: Debuggers are an essential tool for developers. Although Elix
 
 Expected results: A debugger tool.
 
-Knowledge prerequisites: Advanced programming background, basic knowledge of Elixir
+Knowledge prerequisites: Advanced programming background, basic knowledge of Elixir.
 
-Mentor: José Valim
+Mentor: José Valim.
+
+### Idea #3: A Language Integrated Query
+
+Brief explanation: Interaction with databases are a common requirement for many applications. Although Elixir developers have access Erlang libraries that interact to the database, some of them requires writing SQL by hand, others have a complicated to use API. The goal of this project is to provide a language integrated query, similar to [LINQ in C#](http://msdn.microsoft.com/en-us/library/vstudio/bb397926.aspx) and [Query Expressions in F#](http://msdn.microsoft.com/en-us/library/vstudio/hh225374.aspx) allowing a developer to easily interact and manipulate databases.
+
+Expected results: A library integrated with Elixir that allows easy database interaction.
+
+Knowledge prerequisites: Intermediate SQL knowledge, basic knowledge of Elixir.
+
+Mentor: José Valim.

@@ -6,10 +6,20 @@ Ideas are listed in no particular order.
 
 ### Idea #1: Process monitoring
 
-Brief explanation: Elixir is built on top of the Actor paradigm, where any Elixir code is running inside an Actor and messages are being exchanged in between them. The goal of this project is to provide a set of modern tools that run in the browser that allows developers to inspect the Actors running, their activity and possible trace the messages exchange in between them.
+Brief explanation: Elixir is built on top of the Actor paradigm, which are called Processes in the Erlang VM parlance. Any Elixir software is made of many of those processes running concurrently exchanging messages between them. The goal of this project is to provide an application thats run in the browser that allows developers to inspect the processes running, their activity and trace the messages exchanged in between them.
 
-Expected results: A simple web application that interacts with Elixir/Erlang VM.
+Expected results: A web application that interacts with Elixir processes.
 
-Knowledge prerequisites: Good knowledge with web development (HTML/JS), basic knowledge of Elixir
+Knowledge prerequisites: Good knowledge with web development (HTML/JS), basic knowledge of Elixir.
+
+Mentor: José Valim.
+
+### Idea #2: Debugger and inspection
+
+Brief explanation: Debuggers are an essential tool for developers. Although Elixir provides a REPL and term inspecting, there isn't a general purpose debugger available. The goal of this project is to improve the state of art of Elixir's debuggers and inspections tools by providing a debugger with pretty printing, step by step instructions, source navigation and more.
+
+Expected results: A debugger tool.
+
+Knowledge prerequisites: Advanced programming background, basic knowledge of Elixir
 
 Mentor: José Valim

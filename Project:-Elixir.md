@@ -1,5 +1,5 @@
 * Website: http://elixir-lang.org/
-* Responsible: José Valim (jose.valim at gmail)
+* Responsible: José Valim (jose.valim at gmail), Yurii Rashkovskii (yrashk at gmail)
 * Notes: most ideas here requires only basic Elixir knowledge and the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) is a good starting point
 
 Ideas are listed in no particular order.
@@ -10,7 +10,7 @@ Brief explanation: Elixir is built on top of the Actor paradigm, which are calle
 
 Expected results: A web application that interacts with Elixir processes.
 
-Knowledge prerequisites: Good knowledge with web development (HTML/JS), basic knowledge of Elixir.
+Knowledge prerequisites: Good knowledge with web development (HTML/JS), basic Elixir knowledge.
 
 Mentor: José Valim.
 
@@ -20,7 +20,7 @@ Brief explanation: Debuggers are an essential tool for developers. Although Elix
 
 Expected results: A debugger tool.
 
-Knowledge prerequisites: Advanced programming background, basic knowledge of Elixir.
+Knowledge prerequisites: Advanced programming background, basic Elixir knowledge.
 
 Mentor: José Valim.
 
@@ -30,6 +30,16 @@ Brief explanation: Interaction with databases are a common requirement for many 
 
 Expected results: A library integrated with Elixir that allows easy database interaction.
 
-Knowledge prerequisites: Intermediate SQL knowledge, basic knowledge of Elixir.
+Knowledge prerequisites: Intermediate SQL knowledge, basic Elixir knowledge.
+
+Mentor: José Valim.
+
+### Idea #4: Windows support
+
+Brief explanation: Many developers use Windows as their main Operating System and Elixir should provide proper support to those developers. The goal of this project is to ensure Elixir natively compiles on Windows and to provide a set of tools to developers who wish to precompile their projects on Windows.
+
+Expected results: Elixir reliably running on Windows environment.
+
+Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic Elixir knowledge.
 
 Mentor: José Valim.

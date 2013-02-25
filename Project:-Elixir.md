@@ -12,7 +12,7 @@ Expected results: A web application that interacts with Elixir processes.
 
 Knowledge prerequisites: Good knowledge with web development (HTML/JS), basic Elixir knowledge.
 
-Mentor: José Valim.
+Mentor: José Valim, Yurii Rashkovskii.
 
 ### Idea #2: Debugger and inspection
 
@@ -22,7 +22,7 @@ Expected results: A debugger tool.
 
 Knowledge prerequisites: Basic Elixir knowledge.
 
-Mentor: José Valim.
+Mentor: José Valim, Yurii Rashkovskii.
 
 ### Idea #3: A Language Integrated Query
 
@@ -32,7 +32,7 @@ Expected results: A library integrated with Elixir that allows easy database int
 
 Knowledge prerequisites: Intermediate SQL knowledge, basic Elixir knowledge.
 
-Mentor: José Valim.
+Mentor: José Valim, Yurii Rashkovskii.
 
 ### Idea #4: Windows support
 

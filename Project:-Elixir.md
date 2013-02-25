@@ -1,5 +1,5 @@
 * Website: http://elixir-lang.org/
-* Responsible: José Valim (jose.valim at gmail), Yurii Rashkovskii (yrashk at gmail)
+* Responsible: José Valim (jose.valim at gmail), Yurii Rashkovskii (yrashk at gmail), Devin Torres (devin at devintorr.es)
 * Notes: most ideas here requires only basic Elixir knowledge and a good read on the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) with basic functional programming experience is enough to get started. Feel free to e-mail the responsible above if you have any questions 
 
 Ideas are listed in no particular order.
@@ -42,7 +42,7 @@ Expected results: Elixir reliably running on Windows environment.
 
 Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic Elixir knowledge.
 
-Mentor: José Valim.
+Mentor: José Valim, Devin Torres
 
 ### Idea #5: Actors abstractions
 
@@ -52,4 +52,4 @@ Expected results: A set of Actor abstractions available in Elixir's developers t
 
 Knowledge prerequisites: Prior knowledge of the actors system, basic Elixir knowledge.
 
-Mentor: José Valim.
+Mentor: José Valim, Devin Torres

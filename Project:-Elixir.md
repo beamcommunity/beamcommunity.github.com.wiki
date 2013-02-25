@@ -42,14 +42,14 @@ Expected results: Elixir reliably running on Windows environment.
 
 Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic Elixir knowledge.
 
-Mentor: José Valim, Devin Torres
+Mentor: José Valim, Devin Torres.
 
 ### Idea #5: Actors abstractions
 
-Brief explanation: [OTP](http://en.wikipedia.org/wiki/Open_Telecom_Platform) provides a supervisors, gen servers and other abstractions useful for Elixir developers. However, there are abstractions that can be built on top of those and would be useful for everyday developers, like [connection pools](https://github.com/devinus/poolboy), [circuit breakers](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html) and a routers that can delegate messages to a number of routees using different strategies (round robin, broadcast, etc). The goal of this project is to build a set of abstractions so they are available in Elixir's developers toolset.
+Brief explanation: [OTP](http://en.wikipedia.org/wiki/Open_Telecom_Platform) provides a supervisors, gen servers and other abstractions useful for Elixir developers. However, there are abstractions that can be built on top of those and would be useful for everyday developers, like [pools](https://github.com/devinus/poolboy), [circuit breakers](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html) and a routers that can delegate messages to a number of routees using different strategies (round robin, broadcast, etc). The goal of this project is to build a set of abstractions so they are available in Elixir's developers toolset.
 
 Expected results: A set of Actor abstractions available in Elixir's developers toolset.
 
 Knowledge prerequisites: Prior knowledge of the actors system, basic Elixir knowledge.
 
-Mentor: José Valim, Devin Torres
+Mentor: José Valim, Devin Torres.

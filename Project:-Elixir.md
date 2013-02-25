@@ -1,6 +1,6 @@
 * Website: http://elixir-lang.org/
 * Responsible: José Valim (jose.valim at gmail), Yurii Rashkovskii (yrashk at gmail)
-* Notes: most ideas here requires only basic Elixir knowledge and the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) is a good starting point
+* Notes: most ideas here requires only basic Elixir knowledge and a good read on the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) with basic functional programming experience is enough to get started. Feel free to e-mail the responsible above if you have any questions 
 
 Ideas are listed in no particular order.
 
@@ -20,7 +20,7 @@ Brief explanation: Debuggers are an essential tool for developers. Although Elix
 
 Expected results: A debugger tool.
 
-Knowledge prerequisites: Advanced programming background, basic Elixir knowledge.
+Knowledge prerequisites: Basic Elixir knowledge.
 
 Mentor: José Valim.
 
@@ -41,5 +41,15 @@ Brief explanation: Many developers use Windows as their main Operating System an
 Expected results: Elixir reliably running on Windows environment.
 
 Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic Elixir knowledge.
+
+Mentor: José Valim.
+
+### Idea #5: Actors abstractions
+
+Brief explanation: [OTP](http://en.wikipedia.org/wiki/Open_Telecom_Platform) provides a supervisors, gen servers and other abstractions useful for Elixir developers. However, there are abstractions that can be built on top of those and would be useful for everyday developers, like [connection pools](https://github.com/devinus/poolboy), [circuit breakers](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html) and a routers that can delegate messages to a number of routees using different strategies (round robin, broadcast, etc). The goal of this project is to build a set of abstractions so they are available in Elixir's developers toolset.
+
+Expected results: A set of Actor abstractions available in Elixir's developers toolset.
+
+Knowledge prerequisites: Prior knowledge of the actors system, basic Elixir knowledge.
 
 Mentor: José Valim.

@@ -22,7 +22,7 @@ Expected results: A debugger tool.
 
 Knowledge prerequisites: Basic Elixir knowledge.
 
-Mentor: José Valim, Yurii Rashkovskii.
+Mentor: José Valim, Yurii Rashkovskii, Alex Rønne Petersen.
 
 ### Idea #3: A Language Integrated Query
 
@@ -32,7 +32,7 @@ Expected results: A library integrated with Elixir that allows easy database int
 
 Knowledge prerequisites: Intermediate SQL knowledge, basic Elixir knowledge.
 
-Mentor: José Valim, Yurii Rashkovskii.
+Mentor: José Valim, Yurii Rashkovskii, Alex Rønne Petersen.
 
 ### Idea #4: Windows support
 
@@ -42,7 +42,7 @@ Expected results: Elixir reliably running on Windows environment.
 
 Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic Elixir knowledge.
 
-Mentor: José Valim, Devin Torres.
+Mentor: José Valim, Devin Torres, Alex Rønne Petersen.
 
 ### Idea #5: Actors abstractions
 
@@ -52,4 +52,4 @@ Expected results: A set of Actor abstractions available in Elixir's developers t
 
 Knowledge prerequisites: Prior knowledge of the actors system, basic Elixir knowledge.
 
-Mentor: José Valim, Devin Torres.
+Mentor: José Valim, Devin Torres, Alex Rønne Petersen.

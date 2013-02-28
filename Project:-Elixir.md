@@ -53,3 +53,13 @@ Expected results: A set of Actor abstractions available in Elixir's developers t
 Knowledge prerequisites: Prior knowledge of the actors system, basic Elixir knowledge.
 
 Mentor: José Valim, Devin Torres, Alex Rønne Petersen.
+
+### Idea #5: Calendar
+
+Brief explanation: One important but difficult task developers around the world need to work with are time, dates and timezones. The goal of this project is to provide a set of functions that works against date, times and datetimes, considering their timezones. We should be able to calculate dates, check their validity, calculate equivalency between timezones, add dates together and more. 
+
+Expected results: A set of functions that work on date, time, datetime and timezones.
+
+Knowledge prerequisites: Basic Elixir knowledge.
+
+Mentor: José Valim, Devin Torres.

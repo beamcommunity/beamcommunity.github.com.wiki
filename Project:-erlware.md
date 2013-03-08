@@ -1,4 +1,4 @@
-### Project title
+### Modern Erlange Package Manager
 Brief explanation: A proper package manager solution for Erlang: Please see the following for full details: http://hyperthunk.wordpress.com/2012/05/28/does-erlangotp-need-a-new-package-management-solution/
 
 Expected results: 
@@ -25,6 +25,9 @@ Expected results:
  * when a binary artefact is added, it is put on a new branch and tagged – all the index metadata is deleted from the branch/tag so only the artefact remains
  * when pulling the index or a specific artefact that has been located by examining a local copy of the index, you fetch only that specific subset of the repository, by using git’s fetch-pack instruction set
 
-Knowledge prerequisites: A general understanding of Erlang and OTP is required
+Knowledge prerequisites: 
+* A general understanding of Erlang and OTP is required
 
-Mentor: Jordan Wilberding (jwilberding@gmail.com) and Eric Merritt (ericbmerritt@gmail.com)
+Mentors: 
+* Jordan Wilberding (jwilberding@gmail.com)
+* Eric Merritt (ericbmerritt@gmail.com)

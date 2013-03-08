@@ -1,10 +1,11 @@
 ### Modern Erlange Package Manager
-Brief explanation: A proper package manager solution for Erlang: Please see the following for full details: http://hyperthunk.wordpress.com/2012/05/28/does-erlangotp-need-a-new-package-management-solution/
+Brief explanation: A proper package manager solution for Erlang. 
+* Please see the following for full details: http://hyperthunk.wordpress.com/2012/05/28/does-erlangotp-need-a-new-package-management-solution/
 
 Expected results: 
 * we need/want a dependency manager, not a package manager
-* everything works on the command line
-* there is also an Erlang API for everything (with no assumptions about the runtime environment) so that tools integration is easy
+* complete functionality available from the command line (pipeable/scriptable)
+* there is also a complete Erlang API for everything (with no assumptions about the runtime environment) so that tools integration is easy
 * packages need to be identified by name, version and publisher (e.g., basho/rebar-1.0 is not the same as hyperthunk/rebar-1.0)
 * multiple versions of packages (plus maybe multiple originators) may exist within a local machine so….
  * the plain OTP lib_dir thing isn’t going to work (just having basho/rebar-1.0 and hyperthunk/rebar-1.0 installed isn’t viable), and

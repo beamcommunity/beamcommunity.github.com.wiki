@@ -7,7 +7,7 @@ Expected results:
 * there is also an Erlang API for everything (with no assumptions about the runtime environment) so that tools integration is easy
 * packages need to be identified by name, version and publisher (e.g., basho/rebar-1.0 is not the same as hyperthunk/rebar-1.0)
 * multiple versions of packages (plus maybe multiple originators) may exist within a local machine so….
-** the plain OTP lib_dir thing isn’t going to work (just having basho/rebar-1.0 and hyperthunk/rebar-1.0 installed isn’t viable), and
+* * the plain OTP lib_dir thing isn’t going to work (just having basho/rebar-1.0 and hyperthunk/rebar-1.0 installed isn’t viable), and
 ** reltool isn’t going to like this or provide a decent way of handling it
 * so we need some kind of custom local repository
 ** that understands publisher as an additional concept

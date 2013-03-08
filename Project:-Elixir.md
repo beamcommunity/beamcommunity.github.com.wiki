@@ -56,7 +56,7 @@ Mentor: José Valim, Devin Torres, Alex Rønne Petersen
 
 ### Idea #6: Calendar
 
-Brief explanation: One important but difficult task developers around the world need to work with are related to times, dates and timezones. The goal of this project is to provide a set of functions that works against date and times, considering their timezones. We should be able to calculate dates, check their validity, calculate equivalency between timezones, add dates together and more. 
+Brief explanation: One important but difficult task developers around the world need to work with are related to times, dates and timezones. The goal of this project is to provide a set of functions that works against date and times, considering their timezones. We should be able to calculate dates, check their validity, calculate equivalency between timezones, add dates with time intervals and more. 
 
 Expected results: A set of functions that work on date, time, datetime and timezones.
 

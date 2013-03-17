@@ -42,7 +42,7 @@ Expected results: Elixir reliably running on Windows environment.
 
 Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic Elixir knowledge.
 
-Mentor: José Valim, Devin Torres, Alex Rønne Petersen
+Mentor: José Valim, Devin Torres, Alex Rønne Petersen, Dave Cottlehuber
 
 ### Idea #5: Actors abstractions
 

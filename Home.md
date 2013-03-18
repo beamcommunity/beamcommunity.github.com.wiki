@@ -5,6 +5,7 @@ Welcome to the BEAM Community. In this page, we will list projects (alphabetical
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 * [Erlware proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlware) - Erlware is a community to oversee the develop of strategic Erlang tools and libraries
 * [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM) - MongooseIM is a robust and efficient XMPP server aimed at large installations (This is a modified version of ejabberd)
+* [Tsung proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Tsung) - Tsung is a flexible, extensible and large scale benchmark tool.
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system
 
 ## Looking for mentors

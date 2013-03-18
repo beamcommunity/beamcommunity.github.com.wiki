@@ -1,6 +1,7 @@
 Welcome to the BEAM Community. In this page, we will list projects (alphabetically) willing to participate in the Google Summer of Code. Click on the project below to see all proposals/ideas related to that project:
 
 * [Disco proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Disco) - Disco is a distributed computing framework based on the MapReduce paradigm
+* [ejabberd proposals](https://github.com/processone/ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers. This is the most largely used server in the world, running both small personal installation and huge scale deployments.
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 * [Erlware proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlware) - Erlware is a community to oversee the develop of strategic Erlang tools and libraries
 * [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM) - MongooseIM is a robust and efficient XMPP server aimed at large installations

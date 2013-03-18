@@ -37,7 +37,13 @@ Brief explanation: I am a big fan of elixir and I am a big believer that making 
 Another area were Elixir + ejabberd could make sense is building a DSL for ejabberd configuration that would replace the existing and difficult to grap configuration file.
 Maybe mixing the two is even possible, making ejabberd directly extensible from the configuration file with a proper mix of DSL granting both access to configuration patterns and behaviour oriented hooks.
 
-Idea #4: Multi-User chat module scale improvement
+Expected results: 
+
+Knowledge prerequisites: 
+
+Mentor: Alexey Shchepin, Mickaël Rémond
+
+Idea #4: Multi-User chat module scale and robustness
 
 Brief explanation: 
 

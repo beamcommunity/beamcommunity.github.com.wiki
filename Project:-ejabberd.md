@@ -1,5 +1,5 @@
 * Website: http://www.process-one.net/en/ejabberd
-* Responsible: Mickaël Rémond (mremond at process-one), Alexey Shchepin, Jérôme Sautret, Christophe Romain.
+* Responsible: Mickaël Rémond (mremond at process-one), Alexey Shchepin, Badlop, Evgenyi Khramtsov, Jérôme Sautret, Christophe Romain.
 * Notes: Prior knowledge of Erlang (or a functional language) is a good start to begin with the project. We are also open to student proposals.
 
 ejabberd is one of the most known Erlang project, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
@@ -31,7 +31,7 @@ Knowledge prerequisites:
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
-Idea #3: Improve ejabberd configuration and extensibility
+# Idea #3: Improve ejabberd configuration and extensibility
 
 Brief explanation: I am a big fan of elixir and I am a big believer that making ejabberd extensible more easily would be something very valuable. There is plenty of room for improvements. The first that comes to mind is allow writing extensions and plugin using elixir. We would work together to make an even better / clearer API and make it easy to write very powerful modules using elixir.
 Another area were Elixir + ejabberd could make sense is building a DSL for ejabberd configuration that would replace the existing and difficult to grap configuration file.
@@ -43,9 +43,9 @@ Knowledge prerequisites:
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
-Idea #4: Multi-User chat module scale and robustness
+# Idea #4: Multi-User chat module scale and robustness
 
-Brief explanation: 
+Brief explanation: Multi-user chat module is clustered in ejabberd but each chat room itself are not redundant. Making it possible to have multiple instance of rooms running on different node could make them more scalable and resilient to the loss of a node.
 
 Expected results: 
 

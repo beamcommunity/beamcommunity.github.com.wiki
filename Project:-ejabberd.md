@@ -8,18 +8,19 @@ Ideas are listed in no particular orders.
 
 # Idea #1: XMPP and HTTP convergence
 
-Brief explanation: the ability to offer access to ejabberd feature through HTTP. It is possible to map a lot of the operation, semantic of XMPP on top of HTTP. You could for example browser chat rooms, pubsub nodes, etc using a rest interface. A lot could be done that way and it would open up a whole new range of use case of ejabberd to traditional web developers or to environnement where using XMPP directly is difficult.
+Brief explanation: XMPP is a difficult protocol for web developer. It is a connected stateless protocol. However, it is possible to map a lot of the operation, semantic of XMPP on top of HTTP using traditional ReST semantic.. You could for example browse chat rooms, pubsub nodes, etc using a rest interface. If the session can be separated from the routing of the XMPP protocol, it is even possible to send and receive XMPP stanzas through the HTTP protocol.
+A lot could be done that way and it would open up a whole new range of use case of ejabberd to traditional web developers or to environnement where using XMPP directly is difficult.
 
-Expected results: 
+Expected results: ejabberd version that can be controlled either through XMPP or a pure HTTP interface to simplify XMPP usage for web developers.
 
-Knowledge prerequisites: 
+Knowledge prerequisites: Erlang or a functional language and web development.
 
 Mentor: Mickaël Rémond
 
 # Idea #2: Behaviour analysis and metrics
 
-Brief explanation: An XMPP server like ejabberd has hundreds of relevant value to measure and understand its behaviour. For large scale deployment, it is needed that statistics gathering get as lightweight as possible.
-There is already an emerging UDP protocol for lightweight metric gathering which is called Statsd. We propose to implement a scalable statsd implementation in Erlang and add relevants hook in ejabberd for building a Dashboard service.
+Brief explanation: An XMPP server like ejabberd provide hundreds of relevant metrics to measure and understand its behaviour. For large scale deployments, statistics gathering need to be as lightweight and unintrusive as possible.
+There is already an emerging UDP protocol for lightweight metrics gathering which is called Statsd. We propose to implement a scalable statsd code base in Erlang and add relevants hook in ejabberd for building a Dashboard service.
 
 Expected results: Erlang based stats daemons link to a scalable database back-end and a Dashboard to represent the gathered informations.
 
@@ -29,28 +30,29 @@ Mentor: Mickaël Rémond
 
 # Idea #3: Social networking meets chat with Buddycloud protocol
 
-Brief explanation: implement the buddycloud protocol in ejabberd. Buddycloud is an XMPP extension for building social networks.
-Having worked a lot on concept of federated social networks, I would be very interested in participating in such effort, adding another feature set that would be 
+Brief explanation: Buddycloud is an XMPP protocole extension for building federated social networks.
+To spread usage of that protocol it would be useful to add it to ejabberd server. ejabberd being one of the most used server would make that protocol available for thousands of deployment.
 More details here:
 - HTTP API:https://buddycloud.org/wiki/buddycloud_HTTP_API
 - XMPP part: https://buddycloud.org/wiki/XMPP_XEP
 Both elements could be implemented in ejabberd.
 
-Expected results: 
+Expected results: ejabberd implementation that natively support Buddycloud protocol through plugins.
 
-Knowledge prerequisites: 
+Knowledge prerequisites: Erlang or a functional language. Having good knowledge of XMPP protocol is also very important.
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
 # Idea #4: Improve ejabberd configuration and extensibility
 
-Brief explanation: I am a big fan of elixir and I am a big believer that making ejabberd extensible more easily would be something very valuable. There is plenty of room for improvements. The first that comes to mind is allow writing extensions and plugin using elixir. We would work together to make an even better / clearer API and make it easy to write very powerful modules using elixir.
-Another area were Elixir + ejabberd could make sense is building a DSL for ejabberd configuration that would replace the existing and difficult to grap configuration file.
-Maybe mixing the two is even possible, making ejabberd directly extensible from the configuration file with a proper mix of DSL granting both access to configuration patterns and behaviour oriented hooks.
+Brief explanation: There is plenty of room for improvements in both ejabberd configuration, extensions and plugins writing. The idea would be to built a new configuration DSL for ejabberd that would both allow to configure it and enhance its feature set through hooks.
+It would make both an easier to understand config file and a more easily extensible server for casual developers.
+The project will requires to review the existing ejabberd hooks and extend the list to make it suitable for the new DSL.
+Elixir language would be a good candidate for the Domain Specific Language.
 
-Expected results: 
+Expected results: Elixir powered ejabberd version.
 
-Knowledge prerequisites: 
+Knowledge prerequisites: Knowledge of Erlang and possibly ejabberd.
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
@@ -58,8 +60,8 @@ Mentor: Alexey Shchepin, Mickaël Rémond
 
 Brief explanation: Multi-user chat module is clustered in ejabberd but each chat room itself are not redundant. Making it possible to have multiple instance of rooms running on different node could make them more scalable and resilient to the loss of a node.
 
-Expected results: 
+Expected results: More robust chat room service for ejabberd.
 
-Knowledge prerequisites: 
+Knowledge prerequisites: Knowledge of Erlang and XMPP.
 
 Mentor: Alexey Shchepin, Mickaël Rémond

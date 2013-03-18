@@ -1,3 +1,2 @@
-* Website: http://www.process-one.net/en/tsung
+* Website: https://github.com/processone/tsung
 * Responsible: Mickaël Rémond (mremond at process-one), Nicolas Niclausse.
-

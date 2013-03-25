@@ -1,5 +1,9 @@
-### Modern Erlange Package Manager
-Brief explanation: A proper package manager solution for Erlang. 
+* Website: http://www.erlware.org/
+* Responsible: Jordan Wilberding (jwilberding@gmail.com), Eric Merritt (ericbmerritt@gmail.com)
+
+### Idea #1: Modern Erlange Package Manager
+
+Brief explanation: A proper package manager solution for Erlang.
 * Please see the following for full details: http://hyperthunk.wordpress.com/2012/05/28/does-erlangotp-need-a-new-package-management-solution/
 
 Expected results: 

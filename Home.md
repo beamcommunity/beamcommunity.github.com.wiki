@@ -12,7 +12,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 
 ## Instructions for Students
 
-Now is the best time learn more about the BEAM Community! Check our proposals above and [visit our home page] for more info (http://beamcommunity.github.io).
+Now is the best time to learn more about the BEAM Community! Check our proposals above and [visit our home page for more info](http://beamcommunity.github.io).
 
 ## Instructions for Mentors
 

@@ -1,6 +1,7 @@
 * Website: https://github.com/processone/tsung
 * Responsible: Mickaël Rémond (mremond at process-one), Nicolas Niclausse, Eric Cestari, Jérôme Sautret
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
+* You can add Mickaël Rémond on XMPP: mremond A T process-one.net 
 
 # Idea #1: Tsung Integrated Web Server for Control and Graphs
 

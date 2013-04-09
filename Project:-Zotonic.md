@@ -52,22 +52,20 @@ Mentor:
 
 Brief explanation: Add a choice of editor, currently we use TinyMCE for rich text and want to add an option to use markdown for input. This needs to be able to translate stored HTML to markdown if there is no markdown representation of the text.
 
-Expected results:
+Expected results: A plugable system which allows multiple input editors for the main content text.
 
 Knowledge prerequisites:
 
-Mentor:
+Mentor: Arjan Scherpenisse (@acscherp)
 
 
 ### Cooperative editing
 
-Brief explanation: We want to add cooperative editing of resources. This should use markdown for rich text editing.
+Brief explanation: We want to add cooperative editing of resources. This should use markdown for rich text editing. Currently, when multiple editors are editing the same page in the admin, unexpected results can happen. We'd like to see a collaborative editing feature for pages like `etherpad` and google docs offer.
 
-Expected results:
+Knowledge prerequisites: An understanding of various realtime protocols and some experience with the Zotonic admin interface
 
-Knowledge prerequisites:
-
-Mentor:
+Mentor: Arjan Scherpenisse (@acscherp)
 
 
 ### Modules repository integration

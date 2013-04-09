@@ -1,6 +1,7 @@
 * Website: http://elixir-lang.org/
-* Responsible: José Valim (jose.valim at gmail), Yurii Rashkovskii (yrashk at gmail), Devin Torres (devin at devintorr.es)
-* Notes: most ideas here requires only basic Elixir knowledge and a good read on the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) with basic functional programming experience is enough to get started. Feel free to e-mail the responsible above if you have any questions 
+* Responsible: José Valim, Yurii Rashkovskii, Devin Torres
+* Notes: most ideas here requires only basic Elixir knowledge and a good read on the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) with basic functional programming experience is enough to get started
+* If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
 Ideas are listed in no particular order.
 

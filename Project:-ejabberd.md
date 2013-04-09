@@ -2,6 +2,8 @@
 * Responsible: Mickaël Rémond (mremond at process-one), Alexey Shchepin, Badlop, Evgenyi Khramtsov, Jérôme Sautret, Christophe Romain.
 * Notes: Prior knowledge of Erlang (or a functional language) is a good start to begin with the project. We are also open to student proposals.
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
+* You can add Mickaël Rémond on XMPP: mremond A T process-one.net
+
 
 ejabberd is one of the most known Erlang project, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
 

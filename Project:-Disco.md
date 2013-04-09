@@ -1,4 +1,5 @@
 * Website: http://discoproject.org/
+* Responsible: Prashanth Mundkur, Ville Tuulos
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
 Ideas are listed in no particular order.

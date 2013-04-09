@@ -1,4 +1,5 @@
 * Website: http://zotonic.com
+* If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
 List of preliminary ideas, to be sorted, extended and explained.
 
@@ -78,4 +79,3 @@ Expected results:
 Knowledge prerequisites:
 
 Mentor: Andreas Stenius (@kaos)
-

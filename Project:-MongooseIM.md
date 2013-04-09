@@ -1,6 +1,6 @@
 * Website: https://github.com/esl/ejabberd
-* Responsible: Michał Ślaski (michal.slaski at erlang-solutions dot com), Stefan Strigler stefan.strigler at erlang-solutions dot com
-
+* Responsible: Michał Ślaski, Stefan Strigler
+* If you have any questions, send an e-mail to beam-community@googlegroups.com
 
 # Idea #1: Implementation of XEP-0313 Message Archive Management
 

@@ -1,5 +1,6 @@
 * Website: http://www.erlware.org/
-* Responsible: Jordan Wilberding (jwilberding@gmail.com), Eric Merritt (ericbmerritt@gmail.com)
+* Responsible: Jordan Wilberding, Eric Merritt
+* If you have any questions, send an e-mail to beam-community@googlegroups.com
 
 ### Idea #1: Modern Erlange Package Manager
 

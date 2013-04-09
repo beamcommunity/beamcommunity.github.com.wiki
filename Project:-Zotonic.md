@@ -23,7 +23,7 @@ Expected results:
 
 Knowledge prerequisites:
 
-Mentor:
+Mentor: Marc Worrell (@mworrell)
 
 
 ### Dropbox integration

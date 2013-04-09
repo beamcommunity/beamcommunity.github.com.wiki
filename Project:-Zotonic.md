@@ -15,6 +15,17 @@ Knowledge prerequisites:
 Mentor: Andreas Stenius (@kaos)
 
 
+### Boot sequence optimization
+
+Brief explanation: Make Zotonic's startup sequence more durable. Zotonic is capable of virtual-hosting for websites. But it's current model of managing sites is not optimal: all enabled sites are started in parallel, causing database overload and timeouts in supervisors.
+
+Expected results:  Having replaced the site startup sequence with an FSM-based model so we can have more reliable site startup without causing timeouts, and thus make Zotonic capable of serving many (the goal is 1000+) sites.
+
+Knowledge prerequisites: Knowledge about Erlang/OTP, supervisors, automated testing
+
+Mentor:Marc Worrell (@mworrell)
+
+
 ### Timezone support
 
 Brief explanation: Add knowledge of timezones to the request context, make it possible to have timezones in calendars, and other date routines.

@@ -4,6 +4,31 @@
 List of preliminary ideas, to be sorted, extended and explained.
 
 
+### Dropbox integration
+
+Brief explanation: Allow import and export of texts, images, collections, and menu trees using Dropbox.
+
+We have a dedicated Zotonic wiki page about this and related use cases: https://github.com/zotonic/zotonic/wiki/Zotonic-File-Service-API
+
+Expected results: module(s) for integration with dropbox and alike services
+
+Knowledge prerequisites:
+
+Mentor: Andreas Stenius (@kaos)
+
+
+### Modules repository integration
+
+Brief explanation: Admin interface to search/install/uninstall modules from http://modules.zotonic.com.
+The idea is to have an interface with which you can search, explore, install and uninstall modules. Ideally from the browser and the command line. One of the problems is to visualize any startup/runtime problems and module dependencies.
+
+Expected results: Web interface for exploring, installing, updating and uninstalling modules.
+
+Knowledge prerequisites: HTML, web interaction, git
+
+Mentor: Andreas Stenius (@kaos)
+
+
 ### Testability
 
 Brief explanation: Make Zotonic more testable using meck and other techniques. 
@@ -37,17 +62,6 @@ Knowledge prerequisites:
 Mentor: Marc Worrell (@mworrell)
 
 
-### Dropbox integration
-
-Brief explanation: Allow import and export of texts, images, collections, and menu trees using Dropbox.
-
-Expected results:
-
-Knowledge prerequisites:
-
-Mentor: Andreas Stenius (@kaos)
-
-
 ### Calendar synchronization
 
 Brief explanation: Update mod_calendar to enable import/export of iCal events and synchronization with external calendars like Google Calendar.
@@ -77,14 +91,3 @@ Brief explanation: We want to add cooperative editing of resources. This should 
 Knowledge prerequisites: An understanding of various realtime protocols and some experience with the Zotonic admin interface
 
 Mentor: Arjan Scherpenisse (@acscherp)
-
-
-### Modules repository integration
-
-Brief explanation: Admin interface to search/install/uninstall modules from http://modules.zotonic.com.
-
-Expected results:
-
-Knowledge prerequisites:
-
-Mentor: Andreas Stenius (@kaos)

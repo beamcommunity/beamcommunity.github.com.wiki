@@ -2,7 +2,7 @@
 * Responsible: Jordan Wilberding, Eric Merritt
 * If you have any questions, send an e-mail to beam-community@googlegroups.com
 
-### Idea #1: Modern Erlange Package Manager
+### Idea #1: Modern Erlang Package Manager
 
 Brief explanation: A proper package manager solution for Erlang.
 * Please see the following for full details: http://hyperthunk.wordpress.com/2012/05/28/does-erlangotp-need-a-new-package-management-solution/

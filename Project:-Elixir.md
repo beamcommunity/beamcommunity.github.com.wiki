@@ -1,9 +1,8 @@
 * Website: http://elixir-lang.org/
 * Responsible: José Valim, Yurii Rashkovskii, Devin Torres
-* Notes: most ideas here requires only basic Elixir knowledge and a good read on the [Getting Started guide](http://elixir-lang.org/getting_started/1.html) with basic functional programming experience is enough to get started
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
-Ideas are listed in no particular order.
+Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
 ### Idea #1: Process monitoring
 
@@ -17,7 +16,7 @@ Mentor: José Valim, Yurii Rashkovskii.
 
 ### Idea #2: Windows support
 
-Brief explanation: Many developers use Windows as their main Operating System and Elixir should provide proper support to those developers. The goal of this project is to ensure Elixir natively compiles on Windows and to provide a set of tools to developers who wish to precompile their projects on Windows.
+Brief explanation: Many developers use Windows as their main Operating System and Elixir should provide proper support to those developers. The goal of this project is to ensure Elixir natively compiles on Windows and to provide a set of tools to developers who wish to precompile their projects on Windows. We should also provide conveniences to make it easy for Elixir developers to embed C code (via Erlang NIFs) into their mix projects.
 
 Expected results: Elixir reliably running on Windows environment.
 

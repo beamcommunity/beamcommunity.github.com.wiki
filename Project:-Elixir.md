@@ -1,5 +1,5 @@
 * Website: http://elixir-lang.org/
-* Responsible: José Valim, Yurii Rashkovskii, Devin Torres
+* Responsible: José Valim, Eric Meadows Jonsson, Devin Torres
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
@@ -12,7 +12,7 @@ Expected results: A web application that interacts with Elixir processes.
 
 Knowledge prerequisites: Good knowledge with web development (HTML/JS), basic Elixir knowledge.
 
-Mentor: José Valim, Yurii Rashkovskii.
+Mentor: José Valim, Eric Meadows Jonsson, Devin Torres
 
 ### Idea #2: Windows support
 
@@ -22,14 +22,24 @@ Expected results: Elixir reliably running on Windows environment.
 
 Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic Elixir knowledge.
 
-Mentor: José Valim, Devin Torres, Alex Rønne Petersen, Dave Cottlehuber
+Mentor: José Valim, Alex Rønne Petersen, Dave Cottlehuber
 
 ### Idea #3: Calendar
 
 Brief explanation: One important but difficult task developers around the world need to work with are related to times, dates and timezones. The goal of this project is to provide a set of functions that works against date and times, considering their timezones. We should be able to calculate dates, check their validity, calculate equivalency between timezones, add dates with time intervals and more. 
 
-Expected results: A set of functions that work on date, time, datetime and timezones.
+Expected results: A set of modules that work on date, time, datetime and timezones.
 
 Knowledge prerequisites: Basic Elixir knowledge.
+
+Mentor: José Valim, Devin Torres
+
+### Idea #4: Releases
+
+Brief explanation: OTP provides Erlang developers with releases, which allows them to assemble their projects into a package to be deployed in production. The goal of this project is to allow releases to be build directly from Mix (Elixir's build tool) and also support scripts like [Pogo](https://github.com/onkel-dirtus/pogo) for easy management of production nodes.
+
+Expected results: Functionality and tasks to build releases for Elixir projects
+
+Knowledge prerequisites: Intermediate Elixir/OTP knowledge.
 
 Mentor: José Valim, Devin Torres

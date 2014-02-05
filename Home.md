@@ -2,7 +2,7 @@ Welcome to the BEAM Community, for more information about us, [visit our homepag
 
 In this page, we will list projects (alphabetically) that are participating in the BEAM Community. Click on the project below to see all proposals/ideas related to that project:
 
-* Upcoming
+* [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 
 The list of [projects and ideas for 2013 is also available](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013).
 

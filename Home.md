@@ -4,6 +4,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 * [LuvvieScript proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-LuvvieScript) - An Erlang dialect that compiles to Javascript for Actor-style DOM scripting
+* [Swirl proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Swirl)
 
 The list of [projects and ideas for 2013 is also available](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013).
 

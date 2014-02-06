@@ -5,6 +5,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [Disco proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Disco.md) - Disco is a distributed computing framework based on the MapReduce paradigm
 * [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd.md) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
+* [LuvvieScript proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-LuvvieScript) - An Erlang dialect that compiles to Javascript for Actor-style DOM scripting
 * [Swirl proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Swirl)
 
 The list of [projects and ideas for 2013 is also available](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013).

@@ -1,5 +1,5 @@
 * Website: http://luvv.ie/
-* Responsible: Gordon Guthrie
+* Responsible: Gordon Guthrie, Andy Till
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!

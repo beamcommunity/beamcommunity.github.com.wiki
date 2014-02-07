@@ -2,7 +2,7 @@
 * Responsible: Michał Ślaski, Stefan Strigler
 * If you have any questions, send an e-mail to beam-community@googlegroups.com
 
-# Idea #1: 
+# Idea #1: Implementation of XEP-0322 Efficient XML Interchange (EXI) Format
 
 Brief explanation: The Efficient XML Interchange (EXI) format is a compact, high performance XML representation. It improves performance and significantly reduces bandwidth requirements.
 

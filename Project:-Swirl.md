@@ -1,8 +1,8 @@
 * Website: http://skunkwerks.github.io/swirl
-* Responsible: Dave Cottlehuber
+* Responsible: [Dave Cottlehuber](https://twitter.com/dch__) & [Gianluca Stivan](https://twitter.com/yawnt)
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
-The Swirl Project is implementing a new peer-to-peer live streaming protocol that is still in draft, and is  undergoing IETF standardisation. The long-term goal is to develop both clients and servers compatible with the PPSP protocol, from mobile devices through to high-end content delivery applications.
+The Swirl Project is implementing a new peer-to-peer live streaming protocol that is still in draft status, undergoing IETF standardisation. The long-term goal is to develop both clients and server applications compatible with the PPSP protocol, from mobile devices through to high-end content delivery appliances.
 
 The ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
@@ -38,7 +38,7 @@ Mentor: Dave Cottlehuber
 
 ### Idea #4: Dashboards
 
-Brief explanation: PPSP would be very boring without a useful UI to interact with the application - for metrics and controlling various streams. This idea can either be server side focused developing the necessary integration and API to expose the dashboard, or client side using HTML5/CSS etc to display and interact with that API.
+Brief explanation: PPSP would be very boring without a useful UI to interact with the application - for metrics and controlling various streams. This idea can either be server side, focused developing the necessary integration and API to expose the dashboard, or client side using HTML5/CSS etc to display and interact with that API.
 
 Expected results: an integrated dashboard that provides performance metrics and ability to interact with the PPSP application such as viewing active content and streams, peers, and modifying relevant properties.
 
@@ -55,5 +55,5 @@ Expected results: a nodejs module or modules that can run as a PPSP peer, downlo
 
 Knowledge prerequisites: intermediate nodejs developer who is a self starter -- this is your baby end to end! An interest in peer-to-peer networks and data structures such as merkle trees, binmaps, and wire protocols such as LEDBAT, as well as getting nodejs into the browser will be required.
 
-Mentor: tbd
+Mentor: Gianluca Stivan
 

@@ -6,6 +6,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd.md) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
 * [LuvvieScript proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-LuvvieScript) - An Erlang dialect that compiles to Javascript for Actor-style DOM scripting
+* [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM.md) - MongooseIM is a robust and efficient XMPP server aimed at large installations (This is a modified version of ejabberd)
 * [Swirl proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Swirl) - swirl is a high-speed modern peer-to-peer content sharing and live streaming application, based on the new [PPSP draft protocol](http://datatracker.ietf.org/doc/draft-ietf-ppsp-peer-protocol/), broadly similar to BitTorrent
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system 
 

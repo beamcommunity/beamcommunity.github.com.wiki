@@ -10,7 +10,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [Swirl proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Swirl) - swirl is a high-speed modern peer-to-peer content sharing and live streaming application, based on the new [PPSP draft protocol](http://datatracker.ietf.org/doc/draft-ietf-ppsp-peer-protocol/), broadly similar to BitTorrent
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system 
 
-The list of [projects and ideas for 2013 is also available](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013).
+The list of [results, projects and ideas for 2013 is also available](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013/Home.md).
 
 ## Instructions for projects
 

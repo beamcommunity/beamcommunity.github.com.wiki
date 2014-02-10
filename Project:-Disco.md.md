@@ -91,6 +91,8 @@ Disco needs a mechanism to separate its users and limit the interference between
 
 3. Each user should only see the jobs launched by herself.  Only an admin should be able to see the GC statistics and change the configurations of Disco.
 
-Knowledge prerequisites:  Erlang, Http, html/javascript/css
+4. Disco needs a better mechanism for searching through the events of the jobs.  In its current form, doing such searches puts a lot of pressure on disco master.
+
+Knowledge prerequisites:  Erlang, HTTP, html/javascript/css
 
 Mentors: Shayan Pooya, Prashanth Mundkur

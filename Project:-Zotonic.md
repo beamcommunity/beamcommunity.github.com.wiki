@@ -13,7 +13,7 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 ***
 
 
-### IDEA 1. Low level efficiency (MMZ is working on Elli/webmachine)
+### IDEA 1. Low level efficiency (aka Elli/webmachine)
 https://github.com/mmzeeman/elli_machine Uses cutting edge russian space age technology. See: http://drakon-editor.sourceforge.net/. It has a different goal as webmachine and cowboy-rest interface. These are aimed at serving requests for REST-services. We want to build a general purpose CMS on top of it with support for websockets, comet, virtual hosts and more.
 Unit-tests for decision steps in low-level http handling. Etags, If-Range, and friends.
 Integrate elli handover requests needed for handling websockets and large-file uploads.

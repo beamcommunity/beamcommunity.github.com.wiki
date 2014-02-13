@@ -1,5 +1,5 @@
 * Website: https://github.com/esl/MongooseIM
-* Responsible: Michał Ślaski, Stefan Strigler
+* Responsible: Michał Piotrowski, Stefan Strigler
 * If you have any questions, send an e-mail to beam-community@googlegroups.com
 
 ### Idea #1: Implementation of XEP-0322 Efficient XML Interchange (EXI) Format
@@ -10,7 +10,7 @@ Expected results: A module written in Erlang that extends MongooseIM so that it 
 
 Knowledge prerequisites: Erlang or any other functional language, XMPP. 
 
-Mentor: TBD
+Mentor: Michał Piotrowski
 
 ### Idea #2: Implementation of XEP-0280 Message Carbons
 

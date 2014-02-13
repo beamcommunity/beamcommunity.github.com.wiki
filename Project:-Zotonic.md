@@ -22,12 +22,11 @@ Integrate elli handover requests needed for handling websockets and large-file u
 ### IDEA 2. Support low power systems (aka running on ARM or low-level VPS)
 Brief explanation: make Zotonic ideal for cheap low-power systems. Currently there are some inefficiencies in Zotonic, which hinder deployment on these machines. One is a sensitivity to certain timeout situations, which happen more often on slower machines, and another is the time to compile templates to BEAM code.
 This project would involve one or more of the following items:
-Better supervision tree, use circuit breakers for modules/sites
-Timeouts (stability of supervision tree)
 
-ErlyDTL - more efficient template compilation, not compile to code but to byte-machine or data structure
-
-Dispatcher - compile dispatch rules to erlang or an efficient data structure
+ * Better supervision tree, use circuit breakers for modules/sites
+ * Timeouts (stability of supervision tree)
+ * ErlyDTL - more efficient template compilation, not compile to code but to byte-machine or data structure
+ * Dispatcher - compile dispatch rules to erlang or an efficient data structure
 
 Expected result(s): adaptations to Zotonic so that it runs more smoothly on slow and small machines
 

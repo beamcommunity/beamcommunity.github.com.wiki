@@ -24,8 +24,9 @@ Brief explanation: make Zotonic ideal for cheap low-power systems. Currently the
 This project would involve one or more of the following items:
 Better supervision tree, use circuit breakers for modules/sites
 Timeouts (stability of supervision tree)
-ErlyDTL - more efficient template compilation, not compile to code but to byte-machine or data structure
 
+ErlyDTL - more efficient template compilation, not compile to code but to byte-machine or data structure
+Dispatcher - compile dispatch rules to erlang or an efficient data structure
 Expected result(s): adaptations to Zotonic so that it runs more smoothly on slow and small machines
 
 Knowledge prerequisites: a bit of Erlang/OTP for understanding of supervisor trees.

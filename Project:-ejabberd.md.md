@@ -9,7 +9,7 @@ ejabberd is one of the most known Erlang project, developed since 2002 by [Proce
 
 Ideas are listed in no particular orders.
 
-# Idea #1: XMPP and HTTP convergence
+## Idea #1: XMPP and HTTP convergence
 
 Brief explanation: XMPP is a difficult protocol for web developer. It is a connected stateless protocol. However, it is possible to map a lot of the operation, semantic of XMPP on top of HTTP using traditional ReST semantic.. You could for example browse chat rooms, pubsub nodes, etc using a rest interface. If the session can be separated from the routing of the XMPP protocol, it is even possible to send and receive XMPP stanzas through the HTTP protocol.
 A lot could be done that way and it would open up a whole new range of use case of ejabberd to traditional web developers or to environnement where using XMPP directly is difficult.
@@ -20,7 +20,7 @@ Knowledge prerequisites: Erlang or a functional language and web development.
 
 Mentor: Mickaël Rémond
 
-# Idea #2: Behaviour analysis and metrics
+## Idea #2: Behaviour analysis and metrics
 
 Brief explanation: An XMPP server like ejabberd provide hundreds of relevant metrics to measure and understand its behaviour. For large scale deployments, statistics gathering need to be as lightweight and unintrusive as possible.
 There is already an emerging UDP protocol for lightweight metrics gathering which is called Statsd. We propose to implement a scalable statsd code base in Erlang and add relevants hook in ejabberd for building a Dashboard service.
@@ -31,7 +31,7 @@ Knowledge prerequisites: Good networking kwnowledge.
 
 Mentor: Mickaël Rémond
 
-# Idea #3: Social networking meets chat with Buddycloud protocol
+## Idea #3: Social networking meets chat with Buddycloud protocol
 
 Brief explanation: Buddycloud is an XMPP protocole extension for building federated social networks.
 To spread usage of that protocol it would be useful to add it to ejabberd server. ejabberd being one of the most used server would make that protocol available for thousands of deployment.
@@ -46,7 +46,7 @@ Knowledge prerequisites: Erlang or a functional language. Having good knowledge 
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
-# Idea #4: Improve ejabberd configuration and extensibility
+## Idea #4: Improve ejabberd configuration and extensibility
 
 Brief explanation: There is plenty of room for improvements in both ejabberd configuration, extensions and plugins writing. The idea would be to built a new configuration DSL for ejabberd that would both allow to configure it and enhance its feature set through hooks.
 It would make both an easier to understand config file and a more easily extensible server for casual developers.
@@ -59,7 +59,7 @@ Knowledge prerequisites: Knowledge of Erlang and possibly ejabberd.
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
-# Idea #5: Multi-User chat module scale and robustness
+## Idea #5: Multi-User chat module scale and robustness
 
 Brief explanation: Multi-user chat module is clustered in ejabberd but each chat room itself are not redundant. Making it possible to have multiple instance of rooms running on different node could make them more scalable and resilient to the loss of a node.
 

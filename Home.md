@@ -9,6 +9,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [LuvvieScript proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-LuvvieScript) - An Erlang dialect that compiles to Javascript for Actor-style DOM scripting
 * [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM.md) - MongooseIM is a robust and efficient XMPP server aimed at large installations
 * [Swirl proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Swirl) - swirl is a high-speed modern peer-to-peer content sharing and live streaming application, based on the new [PPSP draft protocol](http://datatracker.ietf.org/doc/draft-ietf-ppsp-peer-protocol/), broadly similar to BitTorrent
+* [Work Stealing Scheduling on the Parallella](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Work Stealing Scheduling on the Parallella)
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system 
 
 The list of [results, projects and ideas for 2013 is also available in our archives](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013/Home.md).

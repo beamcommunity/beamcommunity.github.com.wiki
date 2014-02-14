@@ -1,7 +1,7 @@
-Installers for Erlang development environment
-
 * Responsible: Michal Slaski
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
+
+### Project: Installers for Erlang development environment
 
 Brief explanation: Setting up a development environment for Erlang requires installing Erlang Run-Time System and configuring editor of your choice. This project aims at enabling people to compile and run their first program within 30 minutes.
 

@@ -1,5 +1,8 @@
 Project: Work Stealing Scheduling on the Parallella
-Responsible: Erlang Solutions 
+
+Responsible: Erlang Solutions Ltd
+
+If you have any questions, send an e-mail to beam-community@googlegroups.com
 
 Brief explanation:
 

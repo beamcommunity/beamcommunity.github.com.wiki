@@ -10,7 +10,7 @@ Brief explanation: The Efficient XML Interchange (EXI) format is a compact, high
 
 Expected results: A module written in Erlang that extends MongooseIM so that it allows clients to connect to the server and start using EXI directly from the beginning.
 
-Knowledge prerequisites: Erlang or any other functional language, XMPP. 
+Knowledge prerequisites: Erlang or any other functional language, XMPP. [GitHub issue](https://github.com/esl/MongooseIM/issues/145)
 
 Mentor: Michał Piotrowski
 

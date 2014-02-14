@@ -1,6 +1,6 @@
 * Website: https://github.com/esl/MongooseIM
 * Responsible: Michał Piotrowski, Stefan Strigler
-* If you have any questions, send an e-mail to beam-community@googlegroups.com
+* If you have any questions, send an e-mail to beam-community@googlegroups.com or mongoose-im AT erlang-solutions DOT com
 
 Students providing their own ideas are also welcome!
 

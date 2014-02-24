@@ -13,6 +13,10 @@ In this page, we will list projects (alphabetically) that are participating in t
 
 The list of [results, projects and ideas for 2013 is also available in our archives](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013/Home.md).
 
-## Instructions for mentors
+## Instructions for Students
 
-If you work with the Erlang VM and is interested in mentoring a student throughout the summer in one of the projects above, [reach the mailing list](https://groups.google.com/d/forum/beam-community) or join `#beam-community` on irc.freenode.net! The wiki has moderated access, so contact us as well if you want to contribute to new ideas or improve the existing ones.
+Now is the best time to learn more about the BEAM Community! Check our proposals above and visit our home page for more info.
+
+## Instructions for Mentors
+
+If you are interested in mentoring any of the projects above, reach the mailing list or join #beam-community on irc.freenode.net! The wiki has moderated access, so contact us as well if you want to contribute to new ideas or improve the existing ones.

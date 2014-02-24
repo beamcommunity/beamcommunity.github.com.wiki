@@ -57,6 +57,10 @@ Knowledge prerequisites: intermediate nodejs developer who is a self starter -- 
 
 Mentor: Gianluca Stivan
 
+### Idea #6 : Anything!
+
+Take a look at some of the plans in the [approach](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/implementation.md#approach) and [future](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/implementation.md#future-plans) plans section, or drop in and discuss some time!
+
 ### Reference material
 
 More & more information on both PPSP [overview](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/overview.md) and the actual Swirl [implementation](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/implementation.md) is going up each day, including the application [structure](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/supervision.md).

@@ -1,4 +1,4 @@
-* Website: http://skunkwerks.github.io/swirl
+* Website: http://swirl-project.org/
 * Responsible: [Dave Cottlehuber](https://twitter.com/dch__) & [Gianluca Stivan](https://twitter.com/yawnt)
 * If you have any questions, send an e-mail to beam-community@googlegroups.com.
 
@@ -57,3 +57,6 @@ Knowledge prerequisites: intermediate nodejs developer who is a self starter -- 
 
 Mentor: Gianluca Stivan
 
+### Reference material
+
+More & more information on both PPSP [overview](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/overview.md) and the actual Swirl [implementation](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/implementation.md) is going up each day, including the application [structure](https://github.com/skunkwerks/swirl/blob/feature/docs/doc/supervision.md).

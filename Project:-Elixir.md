@@ -24,17 +24,7 @@ Knowledge prerequisites: Intermediate knowledge of build tools on Windows, basic
 
 Mentor: José Valim, Alex Rønne Petersen, Dave Cottlehuber
 
-### Idea #3: Calendar
-
-Brief explanation: One important but difficult task developers around the world need to work with are related to times, dates and timezones. The goal of this project is to provide a set of functions that works against date and times, considering their timezones. We should be able to calculate dates, check their validity, calculate equivalency between timezones, add dates with time intervals and more. 
-
-Expected results: A set of modules that work on date, time, datetime and timezones.
-
-Knowledge prerequisites: Basic Elixir knowledge.
-
-Mentor: José Valim, Devin Torres
-
-### Idea #4: Releases
+### Idea #3: Releases
 
 Brief explanation: OTP provides Erlang developers with releases, which allows them to assemble their projects into a package to be deployed in production. The goal of this project is to allow releases to be build directly from Mix (Elixir's build tool) and also support scripts like [Pogo](https://github.com/onkel-dirtus/pogo) for easy management of production nodes.
 

@@ -63,12 +63,12 @@ Knowledge prerequisites: An understanding and interest in various realtime proto
 ### IDEA 6. Real-time stats
 Brief explanation: add insight to the traffic of a zotonic server. The system already knows a lot about the visitors (user-agent, referrer, ip-address etc) and it would be nice to leverage this into a real-time display per site or aggregated over the whole server. Including historical views for later analysis. An example is how The Guardian uses this kind of real-time information http://www.fastcolabs.com/3026154/how-the-guardian-uses-attention-analytics-to-track-rising-stories
 
+A proof of concept already exists in [mod_admin_stats](https://github.com/zotonic/zotonic/tree/master/modules/mod_admin_stats) for inspiration or as basis for further improvements.
+
 Knowledge prerequisites: understanding of graphing libraries like d3.js, html, stats collection (folsom).
 
 
 ### IDEA 7. OTP-ification of zotonic and the modules.
-Brief explanation: Zotonic is a big system consisting of many modules and other functional parts. The idea is to split Zotonic into smaller OTP applications. This would enable easier re-use, testability and distribution of modules and other parts.
+Brief explanation: Zotonic is a big system consisting of many modules and other functional parts. The idea is to split Zotonic into smaller OTP applications. This would enable easier re-use, improved flexibility, testability and distribution of modules and other parts.
 
 Knowledge prerequisites: understanding of Erlang/OTP, especially application behaviour.
-
-

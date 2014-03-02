@@ -96,3 +96,11 @@ Disco needs a mechanism to separate its users and limit the interference between
 Knowledge prerequisites:  Erlang, HTTP, html/javascript/css
 
 Mentors: Shayan Pooya, Prashanth Mundkur
+
+
+### Idea #8: Add namespace to DDFS.
+Currently all of the tags in ddfs are stored in the same namespace a lot of operations are per tag.  In order to improve the scalability and usability of ddfs, we can add the namespace meta-data to the tags.  This namespace can be used for determining which directory should be used for storing the blobs of a tag.  For example, the file of the namespace temp/test can be stored in the ddfs/temp/test directory (Although the first iteration does not have to support sub namespaces like this).  With this approach, some of the ddfs operations will get much cheaper.  For example, a ddfs ls will be a per namespace and there is much less work to do.  The most important win, however, will be the garbage collection.  Disco can start and finish the gc on one namespace before starting on the next one and therefore reducing the amount of time (and pressure on the system) that gc takes.
+
+Knowledge prerequisites: Erlang
+
+Mentors: Shayan Pooya, Prashanth Mundkur

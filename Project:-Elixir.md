@@ -33,3 +33,13 @@ Expected results: Functionality and tasks to build releases for Elixir projects
 Knowledge prerequisites: Intermediate Elixir/OTP knowledge.
 
 Mentor: José Valim, Devin Torres
+
+### Idea #4: XML processor
+
+The majority of tools for processing XML in the ecosystem are outdated. This project should explore the different approaches to provide a XML processor .
+
+Expected results: A decent XML processor.
+
+Knowledge prerequisites: Intermediate Elixir knowledge.
+
+Mentor: José Valim

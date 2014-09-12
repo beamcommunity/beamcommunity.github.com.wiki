@@ -43,3 +43,15 @@ Expected results: A decent XML processor.
 Knowledge prerequisites: Intermediate Elixir knowledge.
 
 Mentor: José Valim
+
+### Idea #5: Project Jupyter integration
+
+[iPython](http://ipython.org) has gained more and more traction in the Python community with its rich environment for programming. Recently, the iPython project evolved into the [Jupyter Project](jupyter.org), which aims to provide the same rich environment, not only for Python, but for a diverse range of programming languages.
+
+Many languages have already started to integrate with the Jupyter Project, like [Julia](https://github.com/JuliaLang/IJulia.jl), [Haskell](https://github.com/gibiansky/IHaskell) and [Erlang](https://github.com/robbielynch/ierlang). The goal of this project is to provide integration with the Elixir programming language.
+
+Expected results: Basic integration with the Jupyter Project.
+
+Knowledge prerequisites: Previous experience with web development.
+
+Mentor: José Valim

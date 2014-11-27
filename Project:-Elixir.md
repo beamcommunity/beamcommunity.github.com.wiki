@@ -55,3 +55,13 @@ Expected results: Basic integration with the Jupyter Project.
 Knowledge prerequisites: Previous experience with web development.
 
 Mentor: José Valim
+
+### Idea 6: Elixir interface to SMTP and Sendmail
+
+Send e-mails is a common task in many Elixir applications. This idea aims to provide a good project to be used as a foundation by Elixir applications to deliver e-mail via SMTP or Sendmail, often providing robust APIs and/or abstractions other libraries and frameworks can build on top.
+
+Expected results: A set of APIs for e-mail delivery via SMTP and/or Sendmail.
+
+Knowledge prerequisites: Intermediate Elixir knowledge.
+
+Mentor: José Valim

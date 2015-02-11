@@ -1,5 +1,5 @@
 * Website: http://elixir-lang.org/
-* Responsible: José Valim, Eric Meadows Jonsson, Alexei Sholik
+* Responsible: José Valim, Eric Meadows-Jonsson, Alexei Sholik
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
@@ -36,4 +36,4 @@ Expected results: A NoSQL database adapter for Ecto.
 
 Knowledge prerequisites: Intermediate Elixir knowledge.
 
-Mentor: José Valim
+Mentor: José Valim, Eric Meadows-Jonsson

@@ -2,20 +2,19 @@ Welcome to the BEAM Community, for more information about us, [visit our homepag
 
 In this page, we will list projects (alphabetically) that are participating in the BEAM Community. Click on the project below to see all proposals/ideas related to that project:
 
-* [Disco proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Disco) - Disco is a distributed computing framework based on the MapReduce paradigm
-* [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a functional meta-programming language that runs on the Erlang VM
-* [Erlang Development Environment proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlang-Development-Environment) - User friendly installers which set up the whole Erlang development environment
-* [LuvvieScript proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-LuvvieScript) - An Erlang dialect that compiles to Javascript for Actor-style DOM scripting
+* [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments
+* [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications on the Erlang VM
 * [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM) - MongooseIM is a robust and efficient XMPP server aimed at large installations
-* [Swirl proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Swirl) - swirl is a high-speed modern peer-to-peer content sharing and live streaming application, written in Erlang/OTP, and based on the new [PPSP draft protocol](http://datatracker.ietf.org/doc/draft-ietf-ppsp-peer-protocol/), broadly similar to BitTorrent
-* [Work Stealing on the Parallella proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Parallella) - Parallela aims to bring a super computer for everyone and this projects focus on bringing work strealing scheduling to the Parallella
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system 
 
-The list of [results, projects and ideas for 2013 is also available in our archives](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013/Home.md).
+The list of results, projects and ideas from previous years are also available in our archives:
+
+* [2013](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013/Home.md)
+* [2014](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2014/Home.md)
 
 ## Instructions for Students
 
-Now is the best time to learn more about the BEAM Community! Check our proposals above and visit our home page for more info.
+Currently we are applying to be part of the Google Summer of Code 2015. [Get informed about the program](https://www.google-melange.com/gsoc/homepage/google/gsoc2015) and [subscribe to our mailing list](https://groups.google.com/d/forum/beam-community) or join us at `#beam-community` on `irc.freenode.net` for news.
 
 ## Instructions for Mentors
 

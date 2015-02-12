@@ -2,6 +2,7 @@ Welcome to the BEAM Community, for more information about us, [visit our homepag
 
 In this page, we will list projects (alphabetically) that are participating in the BEAM Community. Click on the project below to see all proposals/ideas related to that project:
 
+* [Disco proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - Disco is a distributed computing framework based on the MapReduce paradigm
 * [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications on the Erlang VM
 * [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM) - MongooseIM is a robust and efficient XMPP server aimed at large installations

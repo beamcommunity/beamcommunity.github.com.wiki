@@ -1,9 +1,14 @@
 * Website: http://www.process-one.net/en/ejabberd
-* Responsible: Mickaël Rémond (mremond at process-one), Alexey Shchepin, Badlop, Evgenyi Khramtsov, Jérôme Sautret, Christophe Romain
+* Responsible: Mickaël Rémond (mremond at process-one)
+* Possible mentors: Mickaël Rémond ([experienced mentor, since 2006](http://wiki.xmpp.org/web/Real-time_wiki)) Alexey Shchepin, Badlop, Evgenyi Khramtsov, Jérôme Sautret, Christophe Romain
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 * You can add Mickaël Rémond on XMPP: mremond AT process-one DOT net
 
 ejabberd is one of the most known Erlang project, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
+
+Ahead of the Summer of code, we have prepared a way to automatically setup for ejabberd development environment [ejabberd-vagrant-dev](https://github.com/processone/ejabberd-vagrant-dev)
+
+As a student, you can select the language you prefer to contribute to ejabberd, between Erlang and Elixir.
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
@@ -40,7 +45,7 @@ Both elements could be implemented in ejabberd.
 
 Expected results: ejabberd implementation that natively support Buddycloud protocol through plugins.
 
-Knowledge prerequisites: Erlang or a functional language. Having good knowledge of XMPP protocol is also very important.
+Knowledge prerequisites: Erlang, Elixir or a functional language. Having good knowledge of XMPP protocol is also very important.
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
@@ -63,6 +68,6 @@ Brief explanation: Multi-user chat module is clustered in ejabberd but each chat
 
 Expected results: More robust chat room service for ejabberd.
 
-Knowledge prerequisites: Knowledge of Erlang and XMPP.
+Knowledge prerequisites: Knowledge of Erlang and XMPP. This is a non-trivial effort, but mentors will be able to assist you.
 
 Mentor: Alexey Shchepin, Mickaël Rémond

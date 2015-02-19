@@ -1,5 +1,5 @@
 * Website: http://zotonic.com
-* Responsible: Marc Worrell, Andreas Stenius
+* Responsible: Marc Worrell, Andreas Stenius, Arjan Scherpenisse
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!

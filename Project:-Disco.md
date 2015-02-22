@@ -15,6 +15,7 @@ This project will require knowledge of Python and Erlang.
 Expected results:  A prototype for Disco Streaming
 
 Knowledge prerequisites: Erlang
+
 Mentors: Shayan Pooya, Tim Spurway
 
 ### Idea #2: Add namespace to DDFS.

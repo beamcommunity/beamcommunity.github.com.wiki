@@ -71,3 +71,13 @@ Expected results: More robust chat room service for ejabberd.
 Knowledge prerequisites: Knowledge of Erlang and XMPP. This is a non-trivial effort, but mentors will be able to assist you.
 
 Mentor: Alexey Shchepin, Mickaël Rémond
+
+# Idea #6: Web UI administration improvements: Manage ejabberd services, MUC rooms, etc
+
+Brief explanation: ejabberd comes with a web console to manage the server. However, many administration features are only available from XMPP clients from users with admin rights or from ejabberdctl command-line tools. For example, managing chat rooms would be more efficiently performed using a web front-end. To spread the use of ejabberd as an easy to use corporate chat services, it is important to make it more manageable through a web browser.
+
+Expected results: Revamp ejabberd management web interface with extended features
+
+Knowledge prerequisites: Knowledge of Erlang, XMPP and web developments.
+
+Mentor: Alexey Shchepin, Mickaël Rémond

@@ -39,8 +39,8 @@ Mentor: Mickaël Rémond
 Brief explanation: Buddycloud is an XMPP protocole extension for building federated social networks.
 To spread usage of that protocol it would be useful to add it to ejabberd server. ejabberd being one of the most used server would make that protocol available for thousands of deployment.
 More details here:
-- HTTP API:https://buddycloud.org/wiki/buddycloud_HTTP_API
-- XMPP part: https://buddycloud.org/wiki/XMPP_XEP
+- HTTP API: http://buddycloud.com/api
+- XMPP part: http://xmpp.org/extensions/inbox/buddycloud-channels.html
 Both elements could be implemented in ejabberd.
 
 Expected results: ejabberd implementation that natively support Buddycloud protocol through plugins.

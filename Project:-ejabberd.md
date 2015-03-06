@@ -10,6 +10,8 @@ Ahead of the Summer of code, we have prepared a way to automatically setup for e
 
 As a student, you can select the language you prefer to contribute to ejabberd, between Erlang and Elixir.
 
+Here is a page to help you get started working with ejabberd community as a GSoC student: [A quick introduction to ejabberd for GSoC hopefuls](https://www.ejabberd.im/node/24794)
+
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
 # Idea #1: XMPP and HTTP convergence

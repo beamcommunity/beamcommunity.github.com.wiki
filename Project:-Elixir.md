@@ -12,7 +12,7 @@ Many languages have already started to integrate with the Jupyter Project, like 
 
 Expected results: Basic integration with the Jupyter Project
 
-Knowledge prerequisites: Previous experience with web development
+Knowledge prerequisites: Previous experience with web development, intermediate knowledge of Elixir or Python
 
 Mentor: José Valim
 

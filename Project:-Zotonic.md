@@ -1,38 +1,49 @@
 * Website: http://zotonic.com
-* Responsible: Marc Worrell, Andreas Stenius, Arjan Scherpenisse
+* Responsible: Marc Worrell, Andreas Stenius, Arjan Scherpenisse, Maas-Maarten Zeeman
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Low level efficiency (aka Elli/webmachine)
+### Idea #1: Logon via email
 
-https://github.com/mmzeeman/elli_machine Uses cutting edge russian space age technology. See: http://drakon-editor.sourceforge.net/. It has a different goal as webmachine and cowboy-rest interface. These are aimed at serving requests for REST-services. We want to build a general purpose CMS on top of it with support for websockets, comet, virtual hosts and more.
-Unit-tests for decision steps in low-level http handling. Etags, If-Range, and friends.
-Integrate elli handover requests needed for handling websockets and large-file uploads.
+Infrequent visitors of websites tend to forget their passwords. Idea is to let people logon via an email message. This is secure enough for simple web sites.
 
-### Idea #2: Support low power systems (aka running on ARM or low-level VPS)
+Scenario:
 
-Brief explanation: make Zotonic ideal for cheap low-power systems. Currently there are some inefficiencies in Zotonic, which hinder deployment on these machines. One is a sensitivity to certain timeout situations, which happen more often on slower machines, and another is the time to compile templates to BEAM code.
-This project would involve one or more of the following items:
+ * Fill in email, click _logon via email_
+ * Receive email, click on link
+ * Logged on at the website
 
- * Better supervision tree, use circuit breakers for modules/sites
- * Timeouts (stability of supervision tree)
- * ErlyDTL - more efficient template compilation, not compile to code but to byte-machine or data structure
- * Dispatcher - compile dispatch rules to erlang or an efficient data structure
+There can be additional security measures:
 
-Expected result(s): adaptations to Zotonic so that it runs more smoothly on slow and small machines
+ * Must logon via the browser where the link was clicked
+ * Link is only valid once
+ * Link is only valid for limited amount of time
 
-Knowledge prerequisites: a bit of Erlang/OTP for understanding of supervisor trees.
+Other easy logon options/ideas are welcome
 
-### Idea #3: Dropbox/GDrive/SkyDrive integration
+### Idea #2: Create resources via email
 
-Brief explanation: Allow import and export of texts, images, collections, and menu trees using Dropbox.
+Add possibility to create specific pages by sending an email to a special email address.
+The pages could include images and attachments included in the email. Special handling could be added to extract the summary or other meta-information.
 
-We have a dedicated Zotonic wiki page about this and related use cases: https://github.com/zotonic/zotonic/wiki/Zotonic-File-Service-API
+Problem is to add some basic security, some ideas include:
 
-Expected results: module(s) for integration with dropbox and alike services
+ * Sender verification (open how to make this more secure)
+ * Email back with a verification request (needs a reply)
 
-Knowledge prerequisites: client/server implementations, interest in data synchronization
+### Idea #3: Moving the zotonic sh scripts to erlang/escript
+
+Currently we are using shell scripts for the command line functionality. Think of starting Zotonic, installing modules, etc.
+
+These command line scripts are fragile and non-portable. That is why we are thinking of replacing them with either Escript or Erlang modules. This would also create opportunities for exposing the script functionalities in a web interface.
+
+What need to be done is:
+
+ * Check on speed of Erlang scripting, can we have a quick starting local node for the scripts?
+ * Design the architecture for the Erlang implementation
+ * Ensure hooks/modules that can be used from within Zotonic itself
+ * Rewrite the scripts in Erlang
 
 ### Idea #4: Cooperative editing
 

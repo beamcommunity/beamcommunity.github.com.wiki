@@ -18,9 +18,9 @@ The list of results, projects and ideas from previous years are also available i
 
 Now is a great time to get started! Go over our Projects / Ideas list above and pick the projects and ideas that interest you the most! Also, [subscribe to our mailing list](https://groups.google.com/d/forum/beam-community) and join us at `#beam-community` on irc.freenode.net
 
-Students should pick their projects and submit proposals from 16th to 27th March. We recommend students to work closely with mentors in order to craft the best proposals. Our mailing list is the best place to ask questions and get more details about our projects!
+Students should pick their projects and submit proposals from 14th to 25th March 2016. We recommend students to work closely with mentors in order to craft the best proposals. Our mailing list is the best place to ask questions and get more details about our projects!
 
-For more information on Google Summer of Code itself, timelines and proposals, [visit the GSoC 2015 website](https://www.google-melange.com/gsoc/org2/google/gsoc2015/beamcommunity).
+For more information on Google Summer of Code itself, timelines and proposals, [visit the GSoC 2016 website](https://summerofcode.withgoogle.com/).
 
 ## Instructions for Mentors
 

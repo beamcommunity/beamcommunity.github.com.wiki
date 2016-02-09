@@ -20,6 +20,6 @@ Idea Description
 
 Expected results: Describe end results
 
-Knowledge prerequisites: Erlang ?, Elixir ?, Other ?
+Knowledge prerequisites: Erlang ?, Elixir ?, XMPP ? Other ?
 
 Possible Mentors: Add names

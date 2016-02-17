@@ -16,8 +16,15 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 At first, we could provide a `gen_dbus` behaviour that a module would implement for exposing services.
 In a second step, a parse transform module would ease development of D-Bus service by simply annotating functions like, for instance, the [Python D-Bus implementation](https://dbus.freedesktop.org/doc/dbus-python/doc/tutorial.html).
 
-Expected results: a functional `gen_dbus` behaviour + a parse transform allowing exposing erlang functions as D-Bus methods.
+#### Expected results: 
 
-Knowledge prerequisites: Linux, Erlang, service-oriented architectures
+* functional `gen_dbus` behaviour 
+* a parse transform allowing exposing erlang functions as D-Bus methods.
+
+#### Knowledge prerequisites: 
+
+* Linux, 
+* Erlang, 
+* service-oriented architectures
 
 Possible Mentors: Jean Parpaillon

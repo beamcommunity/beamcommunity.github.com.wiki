@@ -52,3 +52,24 @@ Some work needs to be done before proposing it as an OTP application:
 * Erlang
 
 #### Possible Mentors: Jean Parpaillon
+
+### Idea #3: Implements SASL mechanisms
+
+[D-Bus](https://dbus.freedesktop.org/doc/dbus-specification.html) implementations must support [all SASL mechanisms](https://dbus.freedesktop.org/doc/dbus-specification.html#auth-mechanisms).
+
+As of today, the following mechanisms are supported, through an easily extensible [API](https://github.com/lizenn/erlang-dbus/blob/master/src/dbus_auth.erl):
+* [ANONYMOUS](https://github.com/lizenn/erlang-dbus/blob/master/src/dbus_auth_anonymous.erl)
+* [COOKIE_SHA1](https://github.com/lizenn/erlang-dbus/blob/master/src/dbus_auth_cookie_sha1.erl)
+* [EXTERNAL](https://github.com/lizenn/erlang-dbus/blob/master/src/dbus_auth_external.erl)
+
+#### Expected results: 
+
+* implements other SASL mechanisms: see [RFC4422](http://tools.ietf.org/html/rfc4422)
+
+#### Knowledge prerequisites: 
+
+* Linux, 
+* Erlang, 
+* Basic authentication mechanisms
+
+#### Possible Mentors: Jean Parpaillon

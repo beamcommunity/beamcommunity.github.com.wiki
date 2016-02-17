@@ -27,4 +27,28 @@ In a second step, a parse transform module would ease development of D-Bus servi
 * Erlang, 
 * service-oriented architectures
 
-Possible Mentors: Jean Parpaillon
+#### Possible Mentors: Jean Parpaillon
+
+### Idea #2: Prepare for OTP integration
+
+[D-Bus](https://dbus.freedesktop.org/doc/dbus-specification.html) is largely used as RPC mechanism on Linux-based systems but can be also used on any modern OS, thanks to multiple transports, not only dependant on the Linux OS.
+
+Some work needs to be done before proposing it as an OTP application:
+* remove OS-dependant code: UNIX socket handling,,
+* use OTP-style Makefiles,
+* integrates unit and functional testing,
+* generates documentation.
+
+#### Expected results: 
+
+* UNIX socket handling: see https://github.com/lizenn/erlang-dbus/issues/8
+* Makefiles use OTP style
+* integrates eunit/common test
+* write basic documentation in OTP style
+
+#### Knowledge prerequisites: 
+
+* Linux, 
+* Erlang
+
+#### Possible Mentors: Jean Parpaillon

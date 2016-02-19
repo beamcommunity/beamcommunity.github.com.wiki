@@ -26,9 +26,10 @@ For bonus points, this query DSL could be compiled so that it generates an Erlan
 
 Expected results: An improved search experience for Zotonic developers, and a more flexible search query model
 
-Knowledge prerequisites: Erlang, HTML5, CSS, Javascript
+Knowledge prerequisites: Erlang, SQL
 
 Possible Mentors: Arjan Scherpenisse, Marc Worrell
+
 
 ### Idea #3: Mailinglist / e-mail module extensions
 
@@ -38,3 +39,13 @@ Zotonic's current mailinglist module is battle-tested and works fine. However, i
 * Integrate e-mail bounce handling so that bounced respondents are automatically unsubscribed
 * Using tracking images to check whether a messages has been opened; and rewrite all URLs in mails to track which links have been clicked
 * Create a page in the admin to visualize these tracking statistics
+
+Knowledge prerequisites: Erlang; knowledge of e-mail systems
+
+### Idea #4: Real-time stats
+
+Brief explanation: add insight to the traffic of a zotonic server. The system already knows a lot about the visitors (user-agent, referrer, ip-address etc) and it would be nice to leverage this into a real-time display per site or aggregated over the whole server. Including historical views for later analysis. An example is how The Guardian uses this kind of real-time information http://www.fastcolabs.com/3026154/how-the-guardian-uses-attention-analytics-to-track-rising-stories
+
+A proof of concept already exists in [mod_admin_stats](https://github.com/zotonic/zotonic/tree/master/modules/mod_admin_stats) for inspiration or as basis for further improvements.
+
+Knowledge prerequisites: understanding of graphing libraries like d3.js, html, stats collection (folsom).

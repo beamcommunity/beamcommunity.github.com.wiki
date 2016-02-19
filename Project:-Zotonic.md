@@ -51,7 +51,7 @@ A proof of concept already exists in [mod_admin_stats](https://github.com/zotoni
 Knowledge prerequisites: understanding of graphing libraries like d3.js, html, stats collection (folsom).
 
 
-### Idea #4: Moving the zotonic sh scripts to erlang/escript
+### Idea #5: Moving the zotonic sh scripts to erlang/escript
 
 Currently we are using shell scripts for the command line functionality. Think of starting Zotonic, installing modules, etc.
 

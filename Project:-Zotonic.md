@@ -29,3 +29,12 @@ Expected results: An improved search experience for Zotonic developers, and a mo
 Knowledge prerequisites: Erlang, HTML5, CSS, Javascript
 
 Possible Mentors: Arjan Scherpenisse, Marc Worrell
+
+### Idea #3: Mailinglist / e-mail module extensions
+
+Zotonic's current mailinglist module is battle-tested and works fine. However, it is not up to par with comparable products like Mailchimp. We would like to add the following features to it:
+
+* DKIM signing of e-mail messages
+* Integrate e-mail bounce handling so that bounced respondents are automatically unsubscribed
+* Using tracking images to check whether a messages has been opened; and rewrite all URLs in mails to track which links have been clicked
+* Create a page in the admin to visualize these tracking statistics

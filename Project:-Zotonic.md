@@ -15,3 +15,9 @@ Expected results: An improved editing experience for the admin users
 Knowledge prerequisites: Erlang, HTML5, CSS, Javascript
 
 Possible Mentors: Arjan Scherpenisse, Marc Worrell
+
+### Idea #2: Search query DSL
+
+Zotonic has its own [datamodel](http://zotonic.com/docs/0.13/user-guide/data-model.html) which is loosely based on the principles of the semantic web. Everything is a *resource*, and resources are connected through edges. To traverse this graph, Zotonic has a basic [search mechanism](http://zotonic.com/docs/0.12/manuals/datamodel/search.html) to select resources based on certain properties.
+
+The current query syntax can be used from URLs, from the templates and from stored `query` resources. However, in each of these instances it has subtle differences. We would like to unify this query syntax so that it is the same everywhere, and, ideally, that it can be made extensible so that modules can be able to add their own operators.

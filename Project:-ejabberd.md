@@ -14,12 +14,12 @@ Here is a page to help you get started working with ejabberd community as a GSoC
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Idea Title
+# Idea #1: Web UI administration improvements: Manage ejabberd services, MUC rooms, etc
 
-Idea Description
+Brief explanation: ejabberd comes with a web console to manage the server. However, many administration features are only available from XMPP clients from users with admin rights or from ejabberdctl command-line tools. For example, managing chat rooms would be more efficiently performed using a web front-end. To spread the use of ejabberd as an easy to use corporate chat services, it is important to make it more manageable through a web browser.
 
-Expected results: Describe end results
+Expected results: Revamp ejabberd management web interface with extended features, with a focus on managing users, MUC Room and shared rosters.
 
-Knowledge prerequisites: Erlang ?, Elixir ?, XMPP ? Other ?
+Knowledge prerequisites: Knowledge of Erlang, XMPP and web developments.
 
-Possible Mentors: Add names
+Mentor: Alexey Shchepin, Mickaël Rémond

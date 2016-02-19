@@ -49,3 +49,20 @@ Brief explanation: add insight to the traffic of a zotonic server. The system al
 A proof of concept already exists in [mod_admin_stats](https://github.com/zotonic/zotonic/tree/master/modules/mod_admin_stats) for inspiration or as basis for further improvements.
 
 Knowledge prerequisites: understanding of graphing libraries like d3.js, html, stats collection (folsom).
+
+
+### Idea #4: Moving the zotonic sh scripts to erlang/escript
+
+Currently we are using shell scripts for the command line functionality. Think of starting Zotonic, installing modules, etc.
+
+These command line scripts are fragile and non-portable. That is why we are thinking of replacing them with either Escript or Erlang modules. This would also create opportunities for exposing the script functionalities in a web interface.
+
+What need to be done is:
+
+ * Check on speed of Erlang scripting, can we have a quick starting local node for the scripts?
+ * Design the architecture for the Erlang implementation
+ * Ensure hooks/modules that can be used from within Zotonic itself
+ * Rewrite the scripts in Erlang
+
+
+Knowledge prerequisites: Erlang, bash

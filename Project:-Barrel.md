@@ -31,7 +31,7 @@ Possible Mentors: Benoit Chesneau
 
 ### Idea #3: Investigate the btree code
 
-Investigate the btree code  specifically, review the way it is handling lists of Key or Value and where its algorithm can be improved. The investigation can be done directly by using [cbt](https://github.com/benoitc/cbt) which only contains the needed modules.
+Investigate the btree code  specifically, review the way it is handling lists and where its algorithm can be improved. The investigation can be done directly by using [cbt](https://github.com/benoitc/cbt) which only contains the needed modules.
 
 Expected results: a review of the code and list of possible optimisations that could be done. 
 

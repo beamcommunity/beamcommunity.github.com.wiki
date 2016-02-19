@@ -18,3 +18,13 @@ Expected results: a prototype of a barrel node showing the usage of Elixir to in
 Knowledge prerequisites: A knowledge of elixir is required to start the project. Example in other supported languages will be provided.
 
 Possible Mentors: Benoit Chesneau
+
+### Idea #2: implement a rabbitmq plugin 
+
+All changes in the databases and indexes (updates, creations and deletions) can be retrieved in Barrel using the HTTP API. There are many usages for such a log. The replication in barrel is based on it. Having a way to send these changes via rabbitmq would open it to more applications and usages.
+
+Expected results: a prototype of a plugin sending the events to  remote application using rabbitmq.
+
+Knowledge prerequisites: A knowledge of Erlang is required. 
+
+Possible Mentors: Benoit Chesneau

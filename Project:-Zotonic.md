@@ -4,12 +4,14 @@
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Idea Title
+### Idea #1: Admin edit page improvements
 
-Idea Description
+The Zotonic admin interface serves its purpose nicely as a CMS for basic tasks. However, there are many improvements that could be made to it to improve the usability of its base, the edit page.
 
-Expected results: Describe end results
+For one, the "page connections" could be highlighted more to stress the semantic nature of the Zotonic data model: make it possible to not only show the outgoing connections (like it currently does), but also the incoming connections. Additionally, the page connections interface currently is unusable when there are many (30+) connections.
 
-Knowledge prerequisites: Erlang ?, Elixir ?, Other ?
+Expected results: An improved editing experience for the admin users
 
-Possible Mentors: Add names
+Knowledge prerequisites: Erlang, HTML5, CSS, Javascript
+
+Possible Mentors: Arjan Scherpenisse, Marc Worrell

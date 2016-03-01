@@ -42,7 +42,19 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 
 **Possible Mentor:** Holger Weiss
 
+# Idea #3: Support for Things Discovery service in ejabberd
 
+**Brief explanation:** The first step in getting Internet of Things over XMPP to take off is to be able to register things. Implementing XMPP-IOT protocol would allow Things to be installed, configured and claimed by their owner.
+
+**Expected results:** 
+
+- Implementation of ejabberd server component conforming to XEP-0347 Internet of Things - Discovery
+
+**Knowledge prerequisites:** XMPP servers in general, Erlang
+
+**Difficulty:** Moderate
+
+**Possible Mentor:** Jérôme Sautret
 
 # Idea #4: Improve ejabberd configuration and extensibility with configuration DSL
 

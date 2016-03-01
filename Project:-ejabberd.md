@@ -1,6 +1,6 @@
 * **Website:** http://www.ejabberd.im/
 * **Responsible:** Mickaël Rémond (mremond at process-one)
-* **Possible mentors:** Mickaël Rémond ([experienced mentor, since 2006](http://wiki.xmpp.org/web/Real-time_wiki)) Alexey Shchepin, Badlop, Evgenyi Khramtsov, Jérôme Sautret, Christophe Romain
+* **Possible mentors:** Mickaël Rémond ([experienced mentor, since 2006](http://wiki.xmpp.org/web/Real-time_wiki)), Alexey Shchepin, Badlop, Evgenyi Khramtsov, Holger Weiss, Jérôme Sautret, Christophe Romain
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 * You can add Mickaël Rémond on XMPP: mremond AT process-one DOT net
 
@@ -25,6 +25,24 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 **Difficulty:** Moderate
 
 **Possible Mentor:** Evgeny Khramtsov, Mickaël Rémond
+
+# Idea #2: Server-to-Server Stream Management Support for ejabberd
+
+**Brief explanation:** Stream Management is a feature that adds a reliability layer to communication between entity on an XMPP network. Stream Management is described in XEP-0198. Stream management is already implemented for client to server communication in ejabberd. However, adding the same level of reliability and robustness to server-to-server communication would make the whole XMPP network more robust.
+
+**Expected results:** 
+
+- Implementation of XEP-0198 for server-to-server communication
+- ejabberd code may be refactored to allow reuse of client to server feature when possible.
+- Ability to cache outgoing messages for a given for a configurable amount of time to allow other end server to reboot or short unavailability will also be added (with correct overflow protection).
+
+**Knowledge prerequisites:** XMPP servers in general, Erlang
+
+**Difficulty:** Moderate
+
+**Possible Mentor:** Holger Weiss
+
+
 
 # Idea #4: Improve ejabberd configuration and extensibility with configuration DSL
 

@@ -14,7 +14,17 @@ Here is a page to help you get started working with ejabberd community as a GSoC
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-# Idea #1: Improve ejabberd configuration and extensibility with configuration DSL
+# Idea #1: Privileged Entity Support to Write Powerful External Components for ejabberd
+
+Brief explanation: Many open source project want to extend XMPP server like ejabberd with external component. The de facto approach used today is XEP-0114: Jabber Component that ejabberd implements. It is however too limited in scope to implement powerful component that need to interact more deeply with the server. The goal of this project is to implement newer server extensions to XMPP that allowing more powerful component to run on ejabberd. This is good for open source in general as those components will also work with all other servers that conform to these protocols. The project will implement XEP-0356 Privileged entity and XEP-0355 Namespace delegation.
+
+Expected results: The goal is to be able to use external components that leverage the new features of XEP-0356 and XEP-0355. The XMPP microblogging components SàT (Salut à Toi) will be used as a reference to valid the project result. The goal is to make those components fully run onto ejabberd with the newly implemented XEP. To fully support this component, a separate XEP will be implemented by community mentor to add missing Pubsub feature (XEP-0351 Recipient server-side filtering). That component, while not mandatory in the context of the project, will allow full validation of the behaviour on an existing full featured component.
+
+Knowledge prerequisites: Knowledge of Erlang and possibly ejabberd.
+
+Mentor: Evgeny Khramtsov, Mickaël Rémond
+
+# Idea #4: Improve ejabberd configuration and extensibility with configuration DSL
 
 Brief explanation: There is plenty of room for improvements in both ejabberd configuration, extensions and plugins writing. The idea would be to built a new configuration DSL (Domain Specific Language) for ejabberd that would both allow to configure it and enhance its feature set through hooks.
 
@@ -28,7 +38,7 @@ Knowledge prerequisites: Knowledge of Erlang and possibly ejabberd.
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
-# Idea #2: Web UI administration improvements: Manage ejabberd services, MUC rooms, etc
+# Idea #5: Web UI administration improvements: Manage ejabberd services, MUC rooms, etc
 
 Brief explanation: ejabberd comes with a web console to manage the server. However, many administration features are only available from XMPP clients from users with admin rights or from ejabberdctl command-line tools. For example, managing chat rooms would be more efficiently performed using a web front-end. To spread the use of ejabberd as an easy to use corporate chat services, it is important to make it more manageable through a web browser.
 
@@ -38,7 +48,7 @@ Knowledge prerequisites: Knowledge of Erlang, XMPP and web developments.
 
 Mentor: Alexey Shchepin, Mickaël Rémond
 
-# Idea #3: XMPP and HTTP convergence
+# Idea #6: XMPP and HTTP convergence
 
 Brief explanation: XMPP is a difficult protocol for web developer. It is a connected stateless protocol. However, it is possible to map a lot of the operation, semantic of XMPP on top of HTTP using traditional ReST semantic.. You could for example browse chat rooms, pubsub nodes, etc using a rest interface. If the session can be separated from the routing of the XMPP protocol, it is even possible to send and receive XMPP stanzas through the HTTP protocol.
 A lot could be done that way and it would open up a whole new range of use case of ejabberd to traditional web developers or to environnement where using XMPP directly is difficult.

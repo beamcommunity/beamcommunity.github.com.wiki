@@ -4,7 +4,20 @@
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Admin edit page improvements
+### Idea #1: Elixir support
+
+Elixir is getting more and more traction these days. Zotonic could benefit from the Elixir community, combining Elixir's modern language features with Zotonic's CMS. This project revolves around the idea of getting Elixir files to compile and load within the Zotonic module system, so that you can write Zotonic modules using Elixir.
+
+Our approach for integration would be that every zotonic module is a standalone Elixir project (with its own `mix.exs` file), and that the Zotonic compiler and module system knows how to interpret these files.
+
+Expected results: An integrated experience for writing Zotonic modules in Elixir
+
+Knowledge prerequisites: Erlang, Elixir
+
+Possible Mentors: Arjan Scherpenisse
+
+
+### Idea #2: Admin edit page improvements
 
 The Zotonic admin interface serves its purpose nicely as a CMS for basic tasks. However, there are many improvements that could be made to it to improve the usability of its base, the edit page.
 
@@ -16,7 +29,7 @@ Knowledge prerequisites: Erlang, HTML5, CSS, Javascript
 
 Possible Mentors: Arjan Scherpenisse, Marc Worrell
 
-### Idea #2: Search query DSL
+### Idea #3: Search query DSL
 
 Zotonic has its own [datamodel](http://zotonic.com/docs/0.13/user-guide/data-model.html) which is loosely based on the principles of the semantic web. Everything is a *resource*, and resources are connected through edges. To traverse this graph, Zotonic has a basic [search mechanism](http://zotonic.com/docs/0.12/manuals/datamodel/search.html) to select resources based on certain properties.
 
@@ -31,7 +44,7 @@ Knowledge prerequisites: Erlang, SQL
 Possible Mentors: Arjan Scherpenisse, Marc Worrell
 
 
-### Idea #3: Mailinglist / e-mail module extensions
+### Idea #4: Mailinglist / e-mail module extensions
 
 Zotonic's current mailinglist module is battle-tested and works fine. However, it is not up to par with comparable products like Mailchimp. We would like to add the following features to it:
 
@@ -42,7 +55,7 @@ Zotonic's current mailinglist module is battle-tested and works fine. However, i
 
 Knowledge prerequisites: Erlang; knowledge of e-mail systems
 
-### Idea #4: Real-time stats
+### Idea #5: Real-time stats
 
 Brief explanation: add insight to the traffic of a zotonic server. The system already knows a lot about the visitors (user-agent, referrer, ip-address etc) and it would be nice to leverage this into a real-time display per site or aggregated over the whole server. Including historical views for later analysis. An example is how The Guardian uses this kind of real-time information http://www.fastcolabs.com/3026154/how-the-guardian-uses-attention-analytics-to-track-rising-stories
 
@@ -51,7 +64,7 @@ A proof of concept already exists in [mod_admin_stats](https://github.com/zotoni
 Knowledge prerequisites: understanding of graphing libraries like d3.js, html, stats collection (folsom).
 
 
-### Idea #5: Moving the zotonic sh scripts to erlang/escript
+### Idea #6: Moving the zotonic sh scripts to erlang/escript
 
 Currently we are using shell scripts for the command line functionality. Think of starting Zotonic, installing modules, etc.
 

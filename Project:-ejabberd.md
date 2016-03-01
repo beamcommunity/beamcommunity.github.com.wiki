@@ -1,6 +1,6 @@
 * **Website:** http://www.ejabberd.im/
 * **Responsible:** Mickaël Rémond (mremond at process-one)
-* Possible mentors:** Mickaël Rémond ([experienced mentor, since 2006](http://wiki.xmpp.org/web/Real-time_wiki)) Alexey Shchepin, Badlop, Evgenyi Khramtsov, Jérôme Sautret, Christophe Romain
+* **Possible mentors:** Mickaël Rémond ([experienced mentor, since 2006](http://wiki.xmpp.org/web/Real-time_wiki)) Alexey Shchepin, Badlop, Evgenyi Khramtsov, Jérôme Sautret, Christophe Romain
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 * You can add Mickaël Rémond on XMPP: mremond AT process-one DOT net
 

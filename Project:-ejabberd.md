@@ -68,6 +68,8 @@ Elixir language would be a good candidate for the Domain Specific Language.
 
 **Knowledge prerequisites:** Knowledge of Erlang and possibly ejabberd.
 
+**Difficulty:** Difficult
+
 **Possible Mentor:** Alexey Shchepin, Mickaël Rémond
 
 # Idea #5: Web UI administration improvements: Manage ejabberd services, MUC rooms, etc
@@ -77,6 +79,8 @@ Elixir language would be a good candidate for the Domain Specific Language.
 **Expected results:** Revamp ejabberd management web interface with extended features, with a focus on managing users, MUC Room and shared rosters.
 
 **Knowledge prerequisites:** Knowledge of Erlang, XMPP and web developments.
+
+**Difficulty:** Difficult
 
 **Possible Mentor:** Alexey Shchepin, Mickaël Rémond
 
@@ -88,5 +92,7 @@ A lot could be done that way and it would open up a whole new range of use case 
 **Expected results:** ejabberd version that can be controlled either through XMPP or a pure HTTP interface to simplify XMPP usage for web developers.
 
 **Knowledge prerequisites:** Erlang or a functional language and web development.
+
+**Difficulty:** Moderate
 
 **Possible Mentor:** Mickaël Rémond

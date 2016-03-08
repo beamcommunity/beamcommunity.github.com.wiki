@@ -8,6 +8,8 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments. Consistently one of the top Erlang projects on Github, contributing for ejabberd give you the chance to get your feature used by millions users. 
 * [Erlang DBus proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlang-DBus) - Erlang D-Bus aims at building reference native Erlang D-Bus implementation for better integration of Erlang code in Linux Desktop environments.
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system.
+* Lasp proposals
+* Riak proposals
 
 ### Possible projects that mentored last year:
 

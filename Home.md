@@ -2,7 +2,7 @@ Welcome to the BEAM Community, for more information about us, [visit our homepag
 
 In this page, we will list projects (alphabetically) that are participating in the BEAM Community. Click on the project below to see all proposals/ideas related to that project:
 
-### Project with proposed ideas (or currently being written):
+### Projects:
 
 * [Barrel proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Barrel) - Barrel is a distributed database.
 * [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments. Consistently one of the top Erlang projects on Github, contributing for ejabberd give you the chance to get your feature used by millions users. 

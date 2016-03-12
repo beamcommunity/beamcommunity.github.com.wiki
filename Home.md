@@ -9,12 +9,6 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [Erlang DBus proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlang-DBus) - Erlang D-Bus aims at building reference native Erlang D-Bus implementation for better integration of Erlang code in Linux Desktop environments.
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system.
 * [Lasp proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Lasp) - Lasp is a functional language designed for large-scale edge computation.
-* Riak proposals
-
-### Possible projects that mentored last year:
-
-* [Disco proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Disco) - Disco is a distributed computing framework based on the MapReduce paradigm.
-* [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications on the Erlang VM.
 
 The list of results, projects and ideas from previous years are also available in our archives:
 

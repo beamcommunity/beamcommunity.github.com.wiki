@@ -23,3 +23,13 @@ Expected results: A deployed application that receives web-hook notifications an
 Knowledge prerequisites: Intermediate Elixir, Intermediate web development
 
 Possible Mentors: José Valim
+
+### Idea #3: `elixirfmt`
+
+Implement a formatter for Elixir code that can take a piece of Elixir code and format it according to a standard style guide. Very similar to tools such as [rustfmt](https://github.com/rust-lang-nursery/rustfmt) and [gofmt](https://golang.org/cmd/gofmt/).
+
+Expected results: a command-line tool that takes Elixir code as input and returns formatted Elixir code as output
+
+Knowledge prerequisites: Intermediate Elixir
+
+Possible Mentors: Andrea Leopardi

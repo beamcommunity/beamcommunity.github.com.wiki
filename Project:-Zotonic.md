@@ -55,16 +55,7 @@ Zotonic's current mailinglist module is battle-tested and works fine. However, i
 
 Knowledge prerequisites: Erlang; knowledge of e-mail systems
 
-### Idea #5: Real-time stats
-
-Brief explanation: add insight to the traffic of a zotonic server. The system already knows a lot about the visitors (user-agent, referrer, ip-address etc) and it would be nice to leverage this into a real-time display per site or aggregated over the whole server. Including historical views for later analysis. An example is how The Guardian uses this kind of real-time information http://www.fastcolabs.com/3026154/how-the-guardian-uses-attention-analytics-to-track-rising-stories
-
-A proof of concept already exists in [mod_admin_stats](https://github.com/zotonic/zotonic/tree/master/modules/mod_admin_stats) for inspiration or as basis for further improvements.
-
-Knowledge prerequisites: understanding of graphing libraries like d3.js, html, stats collection (folsom).
-
-
-### Idea #6: Moving the zotonic sh scripts to erlang/escript
+### Idea #5: Moving the zotonic sh scripts to erlang/escript
 
 Currently we are using shell scripts for the command line functionality. Think of starting Zotonic, installing modules, etc.
 
@@ -76,6 +67,5 @@ What need to be done is:
  * Design the architecture for the Erlang implementation
  * Ensure hooks/modules that can be used from within Zotonic itself
  * Rewrite the scripts in Erlang
-
 
 Knowledge prerequisites: Erlang, bash

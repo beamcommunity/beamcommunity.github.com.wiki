@@ -6,7 +6,7 @@
 
 ejabberd is one of the most known Erlang project, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
 
-Ahead of the Summer of code, we have prepared a way to automatically setup for ejabberd development environment [ejabberd-vagrant-dev](https://github.com/processone/ejabberd-vagrant-dev)
+Ahead of the Summer of code, we have prepared a way to automatically setup for ejabberd development environment [ejabberd-vagrant-dev](https://github.com/processone/ejabberd-vagrant-dev) and docker image [ejabberd/mix](https://hub.docker.com/r/ejabberd/mix/)
 
 As a student, you can select the language you prefer to contribute to ejabberd, between Erlang and Elixir.
 

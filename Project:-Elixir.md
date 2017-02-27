@@ -40,7 +40,7 @@ Possible Mentors: Andrea Leopardi
 and cross-editor protocol for tools to implement features like auto complete, goto definition, find all references, and alike.
 It mediates between the editor (the client) and a language smartness provider (the server).
 
-Knowledge prerequisites: Basic Elixir
+Knowledge prerequisites: Intermediate Elixir
 
 Expected results: A server implemented in Elixir with support for the Language Server Protocol.
 

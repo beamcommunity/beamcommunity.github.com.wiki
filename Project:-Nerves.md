@@ -10,9 +10,7 @@ Nerves runs on BeagleBones, Raspberry Pis, and many other embedded systems, but 
 
 Hardware to be provided as necessary. Specific hardware platform to be determined based on student experience and interest.
 
-Expected results: 
-
-Hardware regression test harness documentation and code integrated into Nerves and at least one working test harness.
+Expected results: Hardware regression test harness documentation and code integrated into Nerves and at least one working test harness.
 
 Knowledge prerequisites: Basic Elixir, Linux. Familiarity with Raspberry Pi, Beaglebone, etc. very helpful.
 

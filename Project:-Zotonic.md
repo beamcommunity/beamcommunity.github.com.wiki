@@ -8,7 +8,9 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 
 Elixir is getting more and more traction these days. Zotonic could benefit from the Elixir community, combining Elixir's modern language features with Zotonic's CMS. This project revolves around the idea of getting Elixir files to compile and load within the Zotonic module system, so that you can write Zotonic modules using Elixir.
 
-Our approach for integration would be that every zotonic module is a standalone Elixir project (with its own `mix.exs` file), and that the Zotonic compiler and module system knows how to interpret these files.
+Our approach for integration would be that Elixir (`*.ex`) files that live in a module directory, are compiled as part of Zotonic's compilation process. If a module or site has a top-level `<module>.ex` file, instead of the usual `<module>.erl` file, it will be compiled as well as an Elixir file.
+
+For writing the proposal it would be best to look at how [Ejabberd has integrated Elixir](https://blog.process-one.net/ejabberd-joins-the-elixir-revolution/) into their project, as we strive for a similar approach.
 
 Expected results: An integrated experience for writing Zotonic modules in Elixir
 

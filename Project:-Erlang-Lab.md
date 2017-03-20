@@ -2,7 +2,7 @@
 * Responsible: Michał Ślaski
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 
-[Erlang Performance Lab](http://www.erlang.pl) is a tool for developers working on systems based on the BEAM virtual machine. It helps with observing a system and its goal is to aid performance analysis.
+[Erlang Lab](http://www.erlang.pl) is a tool for developers working on systems based on the BEAM virtual machine. It helps with observing a system and its goal is to aid performance analysis.
 
 The project consists of Erlang back-end and React front-end. The UI has also Elm-based examples for front-end developers prefering Elm over JS. At present there are views for visualising supervision tree and inter-node traffic. We would like to expand the tool with new views. Each view should focus on analysis of certain kind of problems, e.g. [the supervision tree view](https://github.com/erlanglab/epl_st) aims at rendering graphs representing links between supervisors and workers. Concentration of vertices in one branch of the graph indicates that some supervisors are managing many workers.
 

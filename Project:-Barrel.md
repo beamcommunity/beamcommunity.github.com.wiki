@@ -7,7 +7,7 @@
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Web UI administratiojn
+### Idea #1: Web UI administration
 
 Barrel propose a simple console and HTTP interface to manage the databases but no Web interface is available yet Such UI could helps to discover nodes, setup replication tasks, shows the metrics, manage databases, .. 
 

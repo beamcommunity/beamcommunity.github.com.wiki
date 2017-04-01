@@ -7,15 +7,13 @@
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Implement an elixir backend for indexing and extend the database
+### Idea #1: Web UI administratiojn
 
-Barrel provides a simple way to extend the database with your own modules by hooking them to the database events (database creation/deletion/updates, connections...). Each modules can subscribe to the events and register a callable that may return/modify the results. Additionally, secondary indexes can be created using functions accepting doc and returning a Key/Value tuple.  
+Barrel propose a simple console and HTTP interface to manage the databases but no Web interface is available yet Such UI could helps to discover nodes, setup replication tasks, shows the metrics, manage databases, .. 
 
-For now functions and callable can only be written in Erlang or Javascript. The addition of Elixir to the list of supported language would allow more developers to extend barrel using a concurrent language.
+Expected results: a prototype adding a WEB UI administration to barrel.
 
-Expected results: a prototype of a barrel node showing the usage of Elixir to index the documents and to hook to the database event.
-
-Knowledge prerequisites: A knowledge of elixir is required to start the project. Example in other supported languages will be provided.
+Knowledge prerequisites: Knowledge of Erlang,  and web developments.
 
 Possible Mentors: Benoit Chesneau
 
@@ -29,17 +27,18 @@ Knowledge prerequisites: A knowledge of Erlang is required.
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #3: Investigate the btree code
+### Idea 3: add discovery capabilities  to barrel.
 
-Investigate the btree code  specifically, review the way it is handling lists and where its algorithm can be improved. The investigation can be done directly by using [cbt](https://github.com/benoitc/cbt) which only contains the needed modules.
+Provides a way to discover Barrel nodes on Internet or in your current and setup automatic replications tasks. Such replication tasks could be setup based on the node content and other metadata.
 
-Expected results: a review of the code and list of possible optimisations that could be done. 
+Expected results: provides a prototype to setup replications tasks based on the barrel node discovery. Such prototype could eventually be based on any GOSSIP protocol or DNS
 
-Knowledge prerequisites: Erlang and btree knowledge is required.
+Knowledge prerequisites: Erlang, DNS.
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #4: Add quickcheck testing
+
+### Idea #3: Add quickcheck testing
 
 [QuickCheck](http://www.quviq.com/products/erlang-quickcheck/) is a library for random testing of program properties. Testing automatically barrel using quickcheck would help to improve its code quality. 
 
@@ -49,27 +48,7 @@ Knowledge prerequisites: Quickcheck lite or [Quickcheck-CI](http://quickcheck-ci
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #5: Improve the compaction
-
-The btree backend of Barrel store the data in an append-only manner. It then needs to be compacted from time to time to reduce the size on the disk. When a lot of writes happen on a barrel node, the compaction will take a lot of time to end. A new algorithm is needed to improve it. 
-
-Expected results: a faster compaction of the database.
-
-Knowledge prerequisites: Erlang
-
-Possible Mentors: Benoit Chesneau
-
-### Idea #6: New Javascript backend using a NIF.
-
-The  current Javascript backend in barrel is implemented using spidermonkey 1.8.5 using an Erlang port. Possibly a NIF over spidermonkey or another javascript implementation like V8 could helps to speed its implementation.
-
-Expected results: proof of concept of a new Javascript backend for Barrel
-
-Knowledge prerequisites: Erlang NIFs, C/C++ or any other language used to write the NIF. 
-
-Possible Mentors: Benoit Chesneau
-
-### Idea 7: add windows support.
+### Idea 4: add windows support.
 
 Provides a way to build a Barrel database node for supported Windows platforms.
 

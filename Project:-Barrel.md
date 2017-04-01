@@ -48,7 +48,7 @@ Knowledge prerequisites: Quickcheck lite or [Quickcheck-CI](http://quickcheck-ci
 
 Possible Mentors: Benoit Chesneau
 
-### Idea 4: add windows support.
+### Idea #5: add windows support.
 
 Provides a way to build a Barrel database node for supported Windows platforms.
 

@@ -11,9 +11,9 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 
 Barrel propose a simple console and HTTP interface to manage the databases but no Web interface is available yet Such UI could helps to discover nodes, setup replication tasks, shows the metrics, manage databases, .. 
 
-Expected results: a prototype adding a WEB UI administration to barrel.
+Expected results: a prototype adding a WEB UI administration to barrel as a Single Page Application using simple frameworks like [vue.js](https://vuejs.org) or [Elm](http://elm-lang.org) .
 
-Knowledge prerequisites: Knowledge of Erlang,  and web developments.
+Knowledge prerequisites: Knowledge of Erlang, web developments.
 
 Possible Mentors: Benoit Chesneau
 

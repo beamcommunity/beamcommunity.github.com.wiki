@@ -14,10 +14,10 @@ In this page, we will list projects (alphabetically) that are participating in t
 
 The list of results, projects and ideas from previous years are also available in our archives:
 
-* [2013](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2013/Home.md)
-* [2014](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2014/Home.md)
-* [2015](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2015/Home.md)
-* [2016](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/2016/Home.md)
+* [2013](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2013/Home.md)
+* [2014](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2014/Home.md)
+* [2015](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2015/Home.md)
+* [2016](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2016/Home.md)
 
 ## Instructions for Students
 

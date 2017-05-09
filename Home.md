@@ -12,7 +12,9 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [Nerves proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Nerves) - Nerves Project is a platform and framework to build embedded software in Elixir.
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system.
 
-Here are [the projects from 2017](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2017/Home.md) selected in this year's Google Summer of Code. The list of results, projects and ideas from previous years are also available in our archives:
+The projects selected in this year's Google Summer of Code: [2017](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2017/Home.md)
+
+The list of results, projects and ideas from previous years are also available in our archives:
 
 * [2016](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2016/Home.md)
 * [2015](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2015/Home.md)

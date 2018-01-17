@@ -12,10 +12,9 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [Nerves proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Nerves) - Nerves Project is a platform and framework to build embedded software in Elixir.
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system.
 
-The projects selected in this year's Google Summer of Code: [2017](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2017/Home.md)
-
 The list of results, projects and ideas from previous years are also available in our archives:
 
+* [2017](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2017/Home.md)
 * [2016](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2016/Home.md)
 * [2015](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2015/Home.md)
 * [2014](https://github.com/beamcommunity/beamcommunity.github.com/tree/master/_posts/2014/Home.md)
@@ -25,9 +24,9 @@ The list of results, projects and ideas from previous years are also available i
 
 Now is a great time to get started! Go over our Projects / Ideas list above and pick the projects and ideas that interest you the most! Also, [subscribe to our mailing list](https://groups.google.com/d/forum/beam-community) and join us at `#beam-community` on irc.freenode.net
 
-Students should pick their projects and submit proposals from 20th March to 3rd April 2017. We recommend students to work closely with mentors in order to craft the best proposals. Our mailing list is the best place to ask questions and get more details about our projects!
+Students should pick their projects and submit proposals from 12th to 27th March 2018. We recommend students to work closely with mentors in order to craft the best proposals. Our mailing list is the best place to ask questions and get more details about our projects!
 
-For more information on Google Summer of Code itself, timelines and proposals, [visit the GSoC 2017 website](https://summerofcode.withgoogle.com/).
+For more information on Google Summer of Code itself, timelines and proposals, [visit the GSoC website](https://summerofcode.withgoogle.com).
 
 ## Instructions for Mentors
 

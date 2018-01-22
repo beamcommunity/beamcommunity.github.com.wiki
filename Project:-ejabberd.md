@@ -14,15 +14,17 @@ Here is a page to help you get started working with ejabberd community as a GSoC
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-# Idea #1: Support for "let's encrypt" ACME protocol
+# Idea #1: Spam fighting with Blockchain
 
-**Brief explanation:** [Let's encrypt](https://letsencrypt.org/) is a free, automated and open certificate authority. It simplifies the deployment of trusted SSL certificates. 
+**Brief explanation:** XMPP being a federated open protocol is subject to spam, using messages and contact addition requests. 
 
-Thanks to the [ACME protocol](https://github.com/ietf-wg-acme/acme/), it is possible to make a server like ejabberd compliant with Let's Encrypt, making deployment of secure and trusted certificate much simpler and affordable, even for small, self-administered XMPP services.
+If it is easy to limit messages spam by blocking messages that are not send by existing contacts in roster, contact additions spam is both quite inefficient for spammers but also very annoying for users and difficult to block.
 
-The goal of this project is to implement Automatic Certificate Management Environment for ejabberd.
+By allowing servers to require a small blockchain payment to be attached to contact requests addition, it could be possible to make the cost of mass sending contact addition requests not cost effective to use for spammers.
 
-**Expected results:** Full support of ACME protocol integration in ejabberd.
+The goal of this project is to experiment with XMPP spam fighting by using blockchain to add a small cost to contact addition requests.
+
+**Expected results:** Tool to allow server manage a small blockchain budget and allowing passing small blockchain payment to allow contact addition.
 
 **Knowledge prerequisites:** Erlang
 
@@ -30,23 +32,7 @@ The goal of this project is to implement Automatic Certificate Management Enviro
 
 **Possible Mentor:** Evgeny Khramtsov, Mickaël Rémond
 
-# Idea #2: Server-to-Server Stream Management Support for ejabberd
-
-**Brief explanation:** Stream Management is a feature that adds a reliability layer to communication between entity on an XMPP network. Stream Management is described in XEP-0198. Stream management is already implemented for client to server communication in ejabberd. However, adding the same level of reliability and robustness to server-to-server communication would make the whole XMPP network more robust.
-
-**Expected results:** 
-
-- Implementation of XEP-0198 for server-to-server communication
-- ejabberd code may be refactored to allow reuse of client to server feature when possible.
-- Ability to cache outgoing messages for a given for a configurable amount of time to allow other end server to reboot or short unavailability will also be added (with correct overflow protection).
-
-**Knowledge prerequisites:** XMPP servers in general, Erlang
-
-**Difficulty:** Moderate
-
-**Possible Mentor:** Holger Weiss
-
-# Idea #3: Support for Things Discovery service in ejabberd
+# Idea #2: Support for Things Discovery service in ejabberd
 
 **Brief explanation:** The first step in getting Internet of Things over XMPP to take off is to be able to register things. Implementing XMPP-IOT protocol would allow Things to be installed, configured and claimed by their owner.
 
@@ -60,7 +46,7 @@ The goal of this project is to implement Automatic Certificate Management Enviro
 
 **Possible Mentor:** Jérôme Sautret
 
-# Idea #4: Web UI administration improvements: Manage ejabberd services, MUC rooms, etc
+# Idea #3: Web UI administration improvements: Manage ejabberd services, MUC rooms, etc
 
 **Brief explanation:** ejabberd comes with a web console to manage the server. However, many administration features are only available from XMPP clients from users with admin rights or from ejabberdctl command-line tools. For example, managing chat rooms would be more efficiently performed using a web front-end. To spread the use of ejabberd as an easy to use corporate chat services, it is important to make it more manageable through a web browser.
 
@@ -72,7 +58,7 @@ The goal of this project is to implement Automatic Certificate Management Enviro
 
 **Possible Mentor:** Alexey Shchepin, Mickaël Rémond
 
-# Idea #5: XMPP and HTTP convergence
+# Idea #4: XMPP and HTTP convergence
 
 **Brief explanation:** XMPP is a difficult protocol for web developer. It is a connected stateless protocol. However, it is possible to map a lot of the operation, semantic of XMPP on top of HTTP using traditional ReST semantic.. You could for example browse chat rooms, pubsub nodes, etc using a rest interface. If the session can be separated from the routing of the XMPP protocol, it is even possible to send and receive XMPP stanzas through the HTTP protocol.
 A lot could be done that way and it would open up a whole new range of use case of ejabberd to traditional web developers or to environnement where using XMPP directly is difficult.
@@ -84,3 +70,19 @@ A lot could be done that way and it would open up a whole new range of use case 
 **Difficulty:** Moderate
 
 **Possible Mentor:** Mickaël Rémond
+
+# Idea #5: MQTT to XMPP session
+
+**Brief explanation:** XMPP is used for many IoT project, as it provides federation and identity for objects, allowing message routing.
+
+However, for smaller objects, XMPP is too heavy to be embedded directly and run directly on the object. In those cases, MQTT is often a good choice.
+
+The goal of this project is to provide a connector allowing small devices to connect to ejabberd using MQTT protocol.
+
+**Expected results:** ejabberd version supporting device sessions using MQTT protocol.
+
+**Knowledge prerequisites:** Erlang, XMPP, MQTT protocol
+
+**Difficulty:** Moderate
+
+**Possible Mentor:** Mickaël Rémond, Pawel Chmieslowki

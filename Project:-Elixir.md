@@ -24,3 +24,12 @@ Knowledge prerequisites: Intermediate Elixir
 
 Possible Mentors: José Valim, Michał Muskała
 
+### Idea #3: Improve ElixirBench
+
+[ElixirBench](https://github.com/elixir-bench) is a proof of concept for a comprehensive tool for the Elixir community to monitor performance of Elixir itself and the core libraries. The goal is to have a platform for running continuous benchmarks for various Elixir-based projects to guard from regressions and encourage performance improvements. The project requires two things: improvements to the platform itself (particularly a GitHub integration) and writing some actual benchmarks for different projects - standard library and the elixir compiler being the most important elements and things like [Ecto](http://github.com/elixir-ecto/ecto) and [Plug](https://github.com/elixir-plug/plug) and possibly some other projects as stretch goals.
+
+Expected results: The ElixirBench platform running benchmarks for selected projects nightly
+
+Knowledge prerequisites: Basic React and basic Elixir
+
+Possible mentors: Michał Muskała

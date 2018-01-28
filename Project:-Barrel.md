@@ -23,11 +23,11 @@ All changes in the databases and indexes (updates, creations and deletions) can 
 
 Expected results: a prototype of a plugin sending the events to  remote application using rabbitmq.
 
-Knowledge prerequisites: A knowledge of Erlang is required. 
+Knowledge prerequisites: A knowledge of Erlang is required.
 
 Possible Mentors: Benoit Chesneau
 
-### Idea 3: add discovery capabilities  to barrel.
+### Idea #3: Add discovery capabilities  to barrel
 
 Provides a way to discover Barrel nodes on Internet or in your current and setup automatic replications tasks. Such replication tasks could be setup based on the node content and other metadata.
 
@@ -37,8 +37,7 @@ Knowledge prerequisites: Erlang, DNS.
 
 Possible Mentors: Benoit Chesneau
 
-
-### Idea #3: Add quickcheck testing
+### Idea #4: Add quickcheck testing
 
 [QuickCheck](http://www.quviq.com/products/erlang-quickcheck/) is a library for random testing of program properties. Testing automatically barrel using quickcheck would help to improve its code quality. 
 

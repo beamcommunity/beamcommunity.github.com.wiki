@@ -25,3 +25,28 @@ Expected results:
 
 Knowledge prerequisites: 
 * Erlang
+
+### Idea #3: DHT on Partisan
+
+Let's build a DHT library on Partisan that other libraries (such as Riak Core) can use to build upon.
+
+Expected results: 
+* Design and implementation of DHT on the Partisan library
+
+Knowledge prerequisites: 
+* Erlang
+* DHT (Chord, Dynamo, etc.)
+
+### Idea #4: Scaling Riak Core
+
+Help us evaluate our Partisan-enabled version of Riak Core, identify bottlenecks, and generally come up with designs and tests to scale Riak Core to infinity, and beyond@!
+
+Expected results: 
+* Tests that can identify and reproduce fixes for scalability bottlenecks.
+* Proposed designs to work around these issues. (You'll work with Ph.D. students in the field to make these designs.)
+* Implementation (if, time allows.)
+
+Knowledge prerequisites: 
+* Erlang
+* Riak Core
+* Distributed Systems

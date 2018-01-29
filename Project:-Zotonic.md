@@ -1,73 +1,77 @@
 * Website: http://zotonic.com
-* Responsible: Marc Worrell, Andreas Stenius, Arjan Scherpenisse, Maas-Maarten Zeeman
+* Responsible: Marc Worrell, David de Boer, Maas-Maarten Zeeman
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Elixir support
 
-Elixir is getting more and more traction these days. Zotonic could benefit from the Elixir community, combining Elixir's modern language features with Zotonic's CMS. This project revolves around the idea of getting Elixir files to compile and load within the Zotonic module system, so that you can write Zotonic modules using Elixir.
+### Idea #1: Attack & DDoS detection and counter measures
 
-Our approach for integration would be that Elixir (`*.ex`) files that live in a module directory, are compiled as part of Zotonic's compilation process. If a module or site has a top-level `<module>.ex` file, instead of the usual `<module>.erl` file, it will be compiled as well as an Elixir file.
+An efficient way to analyze incoming traffic and requests on patterns that might indicate abuse. This could be DDoS, password guessing, and other activities.
 
-For writing the proposal it would be best to look at how [Ejabberd has integrated Elixir](https://blog.process-one.net/ejabberd-joins-the-elixir-revolution/) into their project, as we strive for a similar approach.
+The matching should be using constant space and minimal overhead. An idea is to use *Data Sketching*, see https://queue.acm.org/detail.cfm?id=3104030
 
-Expected results: An integrated experience for writing Zotonic modules in Elixir
+This should be done in a separate Erlang application that can be reused by other projects.
+
+Expected results: Erlang application
+
+Knowledge prerequisites: Erlang
+
+Possible Mentors: Marc Worrell, Maas-Maarten Zeeman
+
+
+### Idea #2: Zotonic as Plug for Phoenix
+
+Phoenix is often used to get project quickly up and running. Only later it is realized that having full CMS capabilities is useful. Examples are adding different types of editable content, localization etc.
+
+The idea here is to create a Plug that redirects all requests underneath a certain prefix (e.g. `http://example.com/cms/...` to Zotonic. Zotonic will then take over the request and handle it completely.
+
+This can be accomplished by creating a *Plug*. Prerequisite is to use Zotonic 1.0 (OTP compatible) and a Cowboy 2 compatible version of Phoenix.
+
+Expected results: Zotonic accessible via a Phoenix website
 
 Knowledge prerequisites: Erlang, Elixir
 
-Possible Mentors: Arjan Scherpenisse
+Possible Mentors: Marc Worrell, David de Boer
 
 
-### Idea #2: Admin edit page improvements
+### Idea #3: Generic job queue, scheduling, and distributed processing
 
-The Zotonic admin interface serves its purpose nicely as a CMS for basic tasks. However, there are many improvements that could be made to it to improve the usability of its base, the edit page.
+Zotonic has many periodic and scheduled tasks. Some of these tasks are periodic (cleanup, polling), some are delayed tasks (reindex request), and other tasks (for example ffmpeg rendering of movies).
 
-For one, the "page connections" could be highlighted more to stress the semantic nature of the Zotonic data model: make it possible to not only show the outgoing connections (like it currently does), but also the incoming connections. Additionally, the page connections interface currently is unusable when there are many (30+) connections.
+Idea is to implement a generic task queue, ideally as a separate Erlang application so that it is reusable for other projects.
 
-Expected results: An improved editing experience for the admin users
+The task queue should be able to distribute tasks over other Zotonic/Erlang servers. Examples of a task to distribute could be CPU intensive, like processing images or movies.
 
-Knowledge prerequisites: Erlang, HTML5, CSS, Javascript
+Machines should cooperate in the consumption of each others task queues, matching their capabilities and the resources needed by the tasks.
 
-Possible Mentors: Arjan Scherpenisse, Marc Worrell
+Expected results: Erlang application for distributed task queue handling
 
-### Idea #3: Search query DSL
+Knowledge prerequisites: Erlang
 
-Zotonic has its own [datamodel](http://zotonic.com/docs/0.13/user-guide/data-model.html) which is loosely based on the principles of the semantic web. Everything is a *resource*, and resources are connected through edges. To traverse this graph, Zotonic has a basic [search mechanism](http://zotonic.com/docs/0.12/manuals/datamodel/search.html) to select resources based on certain properties.
-
-The current query syntax can be used from URLs, from the templates and from stored `query` resources. However, in each of these instances it has subtle differences. We would like to unify this query syntax so that it is the same everywhere, and, ideally, that it can be made extensible so that modules can be able to add their own operators.
-
-For bonus points, this query DSL could be compiled so that it generates an Erlang function that produces the necessary SQL to execute the query.
-
-Expected results: An improved search experience for Zotonic developers, and a more flexible search query model
-
-Knowledge prerequisites: Erlang, SQL
-
-Possible Mentors: Arjan Scherpenisse, Marc Worrell
+Possible Mentors: Marc Worrell, David de Boer
 
 
-### Idea #4: Mailinglist / e-mail module extensions
+### Idea #4: Restoring and managing backups
 
-Zotonic's current mailinglist module is battle-tested and works fine. However, it is not up to par with comparable products like Mailchimp. We would like to add the following features to it:
+There is a module to make periodic backups of the database. These are full database and file system dumps.
 
-* DKIM signing of e-mail messages
-* Integrate e-mail bounce handling so that bounced respondents are automatically unsubscribed
-* Using tracking images to check whether a messages has been opened; and rewrite all URLs in mails to track which links have been clicked
-* Create a page in the admin to visualize these tracking statistics
+Right now these can be downloaded by an administrator of a site.
 
-Knowledge prerequisites: Erlang; knowledge of e-mail systems
+Idea is to make this better and more useful:
 
-### Idea #5: Moving the zotonic sh scripts to erlang/escript
+ * Enable system administrators to restore a backup
+ * Use incremental backups, restore to more specific point in time
+ * Have better periods for backups (monthly, weekly, last N days)
 
-Currently we are using shell scripts for the command line functionality. Think of starting Zotonic, installing modules, etc.
+This should then be accessible via the *Zotonic Status Site*.
 
-These command line scripts are fragile and non-portable. That is why we are thinking of replacing them with either Escript or Erlang modules. This would also create opportunities for exposing the script functionalities in a web interface.
+Expected results: Control pages on Zotonic Status Site for managing backups and databases.
 
-What need to be done is:
+Knowledge prerequisites: PostgreSQL, Erlang.
 
- * Check on speed of Erlang scripting, can we have a quick starting local node for the scripts?
- * Design the architecture for the Erlang implementation
- * Ensure hooks/modules that can be used from within Zotonic itself
- * Rewrite the scripts in Erlang
+Possible Mentors: Marc Worrell, Maas-Maarten Zeeman
 
-Knowledge prerequisites: Erlang, bash
+
+
+

@@ -6,7 +6,7 @@ Zotonic is the Erlang web framework and CMS. It used to build dynamic websites w
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Attack & DDoS detection and counter measures
+### Idea #1: Attack & DDoS detection with counter measures
 
 An efficient way to analyze incoming traffic and requests on patterns that might indicate abuse. This could be DDoS, password guessing, and other activities.
 

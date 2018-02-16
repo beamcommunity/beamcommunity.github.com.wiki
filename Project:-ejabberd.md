@@ -4,7 +4,7 @@
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 * You can add Mickaël Rémond on XMPP: mremond AT process-one DOT net
 
-ejabberd is one of the most known Erlang project, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
+ejabberd is one of the best-known Erlang project, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
 
 Ahead of the Summer of code, we have prepared a way to automatically setup for ejabberd development environment [ejabberd-vagrant-dev](https://github.com/processone/ejabberd-vagrant-dev) and docker image [ejabberd/mix](https://hub.docker.com/r/ejabberd/mix/).
 
@@ -24,7 +24,7 @@ By allowing servers to require a small blockchain payment to be attached to cont
 
 The goal of this project is to experiment with XMPP spam fighting by using blockchain to add a small cost to contact addition requests.
 
-**Expected results:** Tool to allow server manage a small blockchain budget and allowing passing small blockchain payment to allow contact addition.
+**Expected results:** Tool to allow servers to manage a small blockchain budget and allowing passing small blockchain payment to allow contact addition.
 
 **Knowledge prerequisites:** Erlang
 
@@ -60,8 +60,8 @@ The goal of this project is to experiment with XMPP spam fighting by using block
 
 # Idea #4: XMPP and HTTP convergence
 
-**Brief explanation:** XMPP is a difficult protocol for web developer. It is a connected stateless protocol. However, it is possible to map a lot of the operation, semantic of XMPP on top of HTTP using traditional ReST semantic.. You could for example browse chat rooms, pubsub nodes, etc using a rest interface. If the session can be separated from the routing of the XMPP protocol, it is even possible to send and receive XMPP stanzas through the HTTP protocol.
-A lot could be done that way and it would open up a whole new range of use case of ejabberd to traditional web developers or to environnement where using XMPP directly is difficult.
+**Brief explanation:** XMPP is a difficult protocol for web developers. It is a connected stateless protocol. However, it is possible to map a lot of the operation, semantic of XMPP on top of HTTP using traditional ReST semantic.. You could for example browse chat rooms, pubsub nodes, etc using a rest interface. If the session can be separated from the routing of the XMPP protocol, it is even possible to send and receive XMPP stanzas through the HTTP protocol.
+A lot could be done that way and it would open up a whole new range of use cases of ejabberd to traditional web developers or to environment where using XMPP directly is difficult.
 
 **Expected results:** ejabberd version that can be controlled either through XMPP or a pure HTTP interface to simplify XMPP usage for web developers.
 

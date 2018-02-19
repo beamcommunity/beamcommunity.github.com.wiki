@@ -22,7 +22,7 @@ Expected results: A working version of the new MySQL driver with Ecto
 
 Knowledge prerequisites: Intermediate Elixir
 
-Possible Mentors: José Valim, Michał Muskała
+Possible Mentors: José Valim, Michał Muskała, James Fish
 
 ### Idea #3: Improve ElixirBench
 
@@ -33,3 +33,13 @@ Expected results: The ElixirBench platform running benchmarks for selected proje
 Knowledge prerequisites: Basic React and basic Elixir
 
 Possible mentors: Michał Muskała
+
+### Idea #4: Add dialyzer task to Elixir
+
+[Dialyzer](http://erlang.org/doc/man/dialyzer.html) is a discrepancy analyzer that ships as part of the Erlang VM. There are two projects that adds Dialyzer support to Elixir applications: [dialyxir](https://github.com/jeremyjh/dialyxir) and [dialyzex](https://github.com/Comcast/dialyzex). The goal of this project is to bring the ideas of both projects with two main new features: better usability (in particular, better error messages and formatting) and the ability to dialyze projects incrementally.
+
+Expected results: A `mix dialyzer` task as part of Elixir
+
+Knowledge prerequisites: Experience with Elixir and Dialyzer
+
+Possible mentors: José Valim, James Fish

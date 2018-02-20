@@ -2,7 +2,9 @@
 * Responsible: Marc Worrell, David de Boer, Maas-Maarten Zeeman
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 
-Zotonic is the Erlang web framework and CMS. It used to build dynamic websites with many visitors on small sized servers. It is written in Erlang and used PostgreSQL as storage.
+Zotonic is the Erlang web framework and CMS. 
+
+Zotonic is efficient, flexible, and powers dynamic websites with many visitors. All this without big powered servers. It is written in Erlang and used PostgreSQL as storage.
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
@@ -72,6 +74,5 @@ Expected results: Control pages on Zotonic Status Site for managing backups and 
 Knowledge prerequisites: PostgreSQL, Erlang.
 
 Possible Mentors: Marc Worrell, Maas-Maarten Zeeman
-
 
 

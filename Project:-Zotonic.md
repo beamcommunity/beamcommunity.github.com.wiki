@@ -4,7 +4,7 @@
 
 Zotonic is the Erlang web framework and CMS. 
 
-Zotonic is efficient, flexible, and powers dynamic websites with many visitors. All this without big powered servers. It is written in Erlang and used PostgreSQL as storage.
+Zotonic is efficient, flexible, and powers dynamic websites with many visitors. All this without big powered servers. It is written in Erlang and uses PostgreSQL as storage.
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 

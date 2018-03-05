@@ -6,7 +6,7 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 
 ### Idea #1: Typespecs to StreamData generators
 
-[StreamData](https://github.com/whatyouhide/stream_data) is a library adds data generation and property-based testing to Elixir. The goal of this project is to read `@type` from BEAM code and automatically get generators out of them. Once that is done, we should use this information to automatically validate `@spec` with data generators.
+[StreamData](https://github.com/whatyouhide/stream_data) is a library that adds data generation and property-based testing to Elixir. The goal of this project is to read `@type` declarations from BEAM code and automatically get generators out of them. Once that is done, we should use this information to automatically validate `@spec` annotations with data generators.
 
 Expected results: An API that builds generators from types and another that validates specs
 

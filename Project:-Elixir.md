@@ -4,7 +4,17 @@
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: A new MySQL driver for Ecto
+### Idea #1: Typespecs to StreamData generators
+
+[StreamData](https://github.com/whatyouhide/stream_data) is a library adds data generation and property-based testing to Elixir. The goal of this project is to read `@type` from BEAM code and automatically get generators out of them. Once that is done, we should use this information to automatically validate `@spec` with data generators.
+
+Expected results: An API that builds generators from types and another that validates specs
+
+Knowledge prerequisites: Intermediate Elixir
+
+Possible Mentors: José Valim, Andrea Leopardi
+
+### Idea #2: A new MySQL driver for Ecto
 
 [Ecto](http://github.com/elixir-ecto/ecto) is a language integrated query and database mapper for Elixir. While it currently has an adapter for MySQL leveraging [mariaex](https://github.com/xerions/mariaex), we believe the community would benefit from a new driver that [is closer in design to Postgrex](https://github.com/elixir-ecto/postgrex). We are particularly interested on students who are an active part of the Elixir community and are interested on working with Ecto in the long term.
 

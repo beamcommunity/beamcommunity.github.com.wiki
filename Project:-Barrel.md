@@ -3,56 +3,61 @@
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 
 [Barrel](https://barrel-db.org) is a modern document-oriented database in Erlang focusing on data locality (put/match the data next to you) and P2P.
-
-
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: Web UI administration
 
-Barrel propose a simple console and HTTP interface to manage the databases but no Web interface is available yet Such UI could helps to discover nodes, setup replication tasks, shows the metrics, manage databases, .. 
+### Idea #1: Build an Elixir binding
 
-Expected results: a prototype adding a WEB UI administration to barrel as a Single Page Application using simple frameworks like [vue.js](https://vuejs.org) or [Elm](http://elm-lang.org) .
+Provide a way to manage a barrel database via the Elixir. The binding should offer a "native"
+experience to the Elixir user. 
 
-Knowledge prerequisites: Knowledge of Erlang, web developments.
+**Expected Result** : an elixir library with its tests 
 
-Possible Mentors: Benoit Chesneau
-
-### Idea #2: implement a rabbitmq plugin 
-
-All changes in the databases and indexes (updates, creations and deletions) can be retrieved in Barrel using the HTTP API. There are many usages for such a log. The replication in barrel is based on it. Having a way to send these changes via rabbitmq would open it to more applications and usages.
-
-Expected results: a prototype of a plugin sending the events to  remote application using rabbitmq.
-
-Knowledge prerequisites: A knowledge of Erlang is required.
+**Knowledge prerequisites**: Knowledge of Elixir
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #3: Add discovery capabilities  to barrel
 
-Provides a way to discover Barrel nodes on Internet or in your current and setup automatic replications tasks. Such replication tasks could be setup based on the node content and other metadata.
+###Idea #2: Improved documentation for Barrel
 
-Expected results: provides a prototype to setup replications tasks based on the barrel node discovery. Such prototype could eventually be based on any GOSSIP protocol or DNS
+Help us document Barrel and provides some example of uses-cases to our users.
 
-Knowledge prerequisites: Erlang, DNS.
+**Expected results**: Documentation: Uses-cases and their examples
 
-Possible Mentors: Benoit Chesneau
-
-### Idea #4: Add quickcheck testing
-
-[QuickCheck](http://www.quviq.com/products/erlang-quickcheck/) is a library for random testing of program properties. Testing automatically barrel using quickcheck would help to improve its code quality. 
-
-Expected results: automates the testing of the barrel code.
-
-Knowledge prerequisites: Quickcheck lite or [Quickcheck-CI](http://quickcheck-ci.com) will be used for the tests. A knowledge or Erlang is required.
+**Knowledge prerequisites**: Erlang
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #5: add windows support.
+
+### Idea #3: Add quickcheck testing
+
+[QuickCheck](http://www.quviq.com/products/erlang-quickcheck/) is a library for random testing of program properties.
+ Testing automatically barrel using quickcheck would help to improve its code quality. 
+
+**Expected results**: automates the testing of the barrel code.
+
+**Knowledge prerequisites**: A knowledge or Erlang is required. A license of Quickcheck will be available.
+
+Possible Mentors: Benoit Chesneau
+
+
+### Idea #4: add windows support.
 
 Provides a way to build a Barrel database node for supported Windows platforms.
 
 Expected results: being able to use Barrel on windows.
 
-Knowledge prerequisites: windows build, erlang build using erlang.mk or rebar 3.
+Knowledge prerequisites: windows build, erlang build using  rebar 3.
+
+Possible Mentors: Benoit Chesneau
+ 
+### Idea #5: add A GraphQL API to barrel
+
+Barrel can be queried using an RPC api but some users would prefer to use GraphQL to easily access and handle the data.
+
+Expected result: design a GraphQL API and a prototype showing its usage.
+
+**Knowledge prerequisites**: A knowledge or Erlang is required. Also have a look to
+[graphql-erlang](https://github.com/shopgun/graphql-erlang)
 
 Possible Mentors: Benoit Chesneau

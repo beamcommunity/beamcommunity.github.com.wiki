@@ -60,7 +60,7 @@ Expected result: design a GraphQL API and a prototype showing its usage.
 **Knowledge prerequisites**: A knowledge or Erlang is required. Also have a look to
 [graphql-erlang](https://github.com/shopgun/graphql-erlang)
 
-### Idea #6: Use RabbitMQ to handle the replication between remote Node
+### Idea #6: Use RabbitMQ to handle the replication between remotes nodes
 
 Barrel handle by defaults the replication using full TCP or using a websockets. The idea is to dp the replication over RabbitMQ.
 

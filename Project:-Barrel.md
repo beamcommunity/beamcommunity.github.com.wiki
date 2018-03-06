@@ -18,7 +18,7 @@ experience to the Elixir user.
 Possible Mentors: Benoit Chesneau
 
 
-###Idea #2: Improved documentation for Barrel
+### Idea #2: Improved documentation for Barrel
 
 Help us document Barrel and provides some example of uses-cases to our users.
 

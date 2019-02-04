@@ -4,7 +4,7 @@
 * If you have any questions, send an e-mail to beam-community AT googlegroups DOT com
 * You can add Mickaël Rémond on XMPP: mremond AT process-one DOT net
 
-ejabberd is one of the best-known Erlang project, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
+ejabberd is one of the best-known Erlang projects, developed since 2002 by [ProcessOne](http://www.process-one.net). As a student, you will have the opportunity to work with the ejabberd historical lead developers directly and work on projects that can have a huge impact given the number of worldwide users.
 
 Ahead of the Summer of code, we have prepared a way to automatically setup for ejabberd development environment [ejabberd-vagrant-dev](https://github.com/processone/ejabberd-vagrant-dev) and docker image [ejabberd/mix](https://hub.docker.com/r/ejabberd/mix/).
 
@@ -71,13 +71,13 @@ A lot could be done that way and it would open up a whole new range of use cases
 
 **Possible Mentor:** Mickaël Rémond
 
-# Idea #5: MQTT to XMPP session
+# Idea #5: MQTT - XMPP Pubsub bridge
 
 **Brief explanation:** XMPP is used for many IoT project, as it provides federation and identity for objects, allowing message routing.
 
 However, for smaller objects, XMPP is too heavy to be embedded directly and run directly on the object. In those cases, MQTT is often a good choice.
 
-The goal of this project is to provide a connector allowing small devices to connect to ejabberd using MQTT protocol.
+The goal of this project is to a way to mix devices connected using either XMPP or MQTT to participate in the same workflow.
 
 **Expected results:** ejabberd version supporting device sessions using MQTT protocol.
 

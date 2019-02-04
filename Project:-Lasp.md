@@ -18,17 +18,7 @@ Knowledge prerequisites:
 * CRDTs
 * Kubernetes
 
-### Idea #2: Improved documentation for Partisan
-
-Help us document our partisan library (replacement for Distributed Erlang) in large-scale cloud applications.
-
-Expected results: 
-* Documentation
-
-Knowledge prerequisites: 
-* Erlang
-
-### Idea #3: DHT on Partisan
+### Idea #2: DHT on Partisan
 
 Let's build a DHT library on Partisan that other libraries (such as Riak Core) can use to build upon.  Ideally, this DHT can be implemented on any of the Partisan backends, will be tested, and will be suited to replace many of the existing open-source implementations that are not complete or well-tested.
 
@@ -39,7 +29,7 @@ Knowledge prerequisites:
 * Erlang
 * DHT (Chord, Dynamo, etc.)
 
-### Idea #4: Scaling Riak Core
+### Idea #3: Scaling Riak Core
 
 Help us evaluate our Partisan-enabled version of Riak Core (a widely used library used by the Riak database, Project FIFO, etc.), identify bottlenecks, and generally come up with designs and tests to scale Riak Core to infinity, and beyond!  
 

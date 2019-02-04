@@ -4,12 +4,12 @@
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: TITLE
+### Idea #1: Two-Factor Authentication for Hex
 
-Description.
+Implement Two-Factor Authentication for package publishing. See: https://github.com/hexpm/hexpm/issues/278
 
-Expected results: 
+Expected results: 2FA implementation for Hex.pm (server), Hex (client), possibly rebar3 (via hex_core)
 
-Knowledge prerequisites: 
+Knowledge prerequisites: Elixir, Erlang (hex_core)
 
-Possible Mentors: 
+Possible Mentors: Eric Meadows-Jönsson, Wojtek Mach

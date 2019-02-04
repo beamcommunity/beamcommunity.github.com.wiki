@@ -6,7 +6,7 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 
 ### Idea #1: Two-Factor Authentication for Hex
 
-Implement Two-Factor Authentication for package publishing. See: https://github.com/hexpm/hexpm/issues/278
+Implement Two-Factor Authentication for package publishing.
 
 Expected results: 2FA implementation for Hex.pm (server), Hex (client), possibly rebar3 (via hex_core)
 

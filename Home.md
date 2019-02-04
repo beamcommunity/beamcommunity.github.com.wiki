@@ -5,7 +5,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 ### Projects:
 
 * [BarrelDB proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Barrel) - Barrel is a distributed database.
-* [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments. Consistently one of the top Erlang projects on Github, contributing for ejabberd give you the chance to get your feature used by millions users. 
+* [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installations and huge scale deployments. Consistently one of the top Erlang projects on Github, contributing for ejabberd give you the chance to get your feature used by millions users. 
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.
 * [Erlang Lab proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlang-Lab) - Erlang Lab can visualise a running Erlang system.
 * [Partisan proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Partisan) - Partisan is the design of an alternative layer for distributed programming and fault testing with Erlang.

@@ -16,7 +16,7 @@ Possible Mentors: Eric Meadows-Jönsson, Wojtek Mach
 
 ### Idea #2: Package vulnerability disclosure for Hex
 
-Add the ability to report vulnerabilities in Hex packages via a form on the https://hex.pm/ website. A group of trusted moderators will be notified that will either accept or reject the report, if accepted the package owners will be notified. After the fix is released, or after a deadline passes, a security advisory will be posted for the package.
+Add the ability to report vulnerabilities in Hex packages via a form on the https://hex.pm/ website. A group of trusted moderators will be notified that will either accept or reject the report, if accepted the package owners will be notified. After the fix is released, or after a deadline passes, a security advisory will be posted for the package. A good proposal would describe what other features could be part of the project.
 
 Expected results: A website form to report vulnerabilities and an interface for the moderators to triage reports and post security advisories.
 

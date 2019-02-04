@@ -8,7 +8,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installation and huge scale deployments. Consistently one of the top Erlang projects on Github, contributing for ejabberd give you the chance to get your feature used by millions users. 
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.
 * [Erlang Lab proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlang-Lab) - Erlang Lab can visualise a running Erlang system.
-* [Lasp proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Lasp) - Lasp is a functional language designed for large-scale edge computation.
+* [Partisan proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Partisan) - Partisan is the design of an alternative layer for distributed programming and fault testing with Erlang.
 * [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM) - MongooseIM is a messaging platform with focus on performance and scalability.
 * [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system.
 

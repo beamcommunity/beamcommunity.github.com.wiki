@@ -13,3 +13,13 @@ Expected results: 2FA implementation for Hex.pm (server), Hex (client), possibly
 Knowledge prerequisites: Elixir, Erlang (hex_core)
 
 Possible Mentors: Eric Meadows-Jönsson, Wojtek Mach
+
+### Idea #X: TITLE
+
+Description.
+
+Expected results:
+
+Knowledge prerequisites:
+
+Possible Mentors:

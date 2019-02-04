@@ -79,7 +79,7 @@ However, for smaller objects, XMPP is too heavy to be embedded directly and run 
 
 The goal of this project is to a way to mix devices connected using either XMPP or MQTT to participate in the same workflow.
 
-**Expected results:** ejabberd version supporting device sessions using MQTT protocol.
+**Expected results:** ejabberd version with ability to subscribe and publish to channel either as MQTT or XMPP.
 
 **Knowledge prerequisites:** Erlang, XMPP, MQTT protocol
 

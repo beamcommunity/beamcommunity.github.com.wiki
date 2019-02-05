@@ -54,5 +54,8 @@ Possible Mentors: Benoit Chesneau
 
 Debugging in barrel is still infant and should be improved. When an issue happen the user should be able to send any useful informations to a ticket (operating system, version, traces, logs ...). The idea is to provides to the user the scripts and tool to automate this process.
 
-**Expected results**: Provide a tool allowing the user to add automatically or manually any useful informations to a ticket when there is a bug.
+**Expected results**: Provide a tool allowing the user to add automatically or manually any useful informations to a ticket when there is a bug. The tool can be written in Erlang or Elixir.
 
+**Knowledge prerequisites**: basic knowledge of Erlang or Elixir
+
+Possible Mentors: Benoit Chesneau

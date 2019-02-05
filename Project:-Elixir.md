@@ -43,13 +43,9 @@ Expected results:
 
 A tool, library, or mix task by which the user could run and use their system in a normal manner - perhaps subjecting it to a barage of integration tests, manual tests, or even put it into production. Then, perhaps a couple of days later, issue a command, and receive a detailed report of unused code.
 
-Knowledge prerequisites:
+Knowledge prerequisites: Elixir / mix / cover
 
-Elixir / mix / cover
-
-Possible Mentors:
-
-Bryan Hunt
+Possible Mentors: Bryan Hunt
 
 ### Idea #X: TITLE
 

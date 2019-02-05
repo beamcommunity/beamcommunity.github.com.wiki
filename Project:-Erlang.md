@@ -28,7 +28,8 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 ### Idea #3: Multi-node distributed tracing with Redbug 
 
 [massemanet/redbug redbug - restricted debugging utility](https://github.com/massemanet/redbug) is an easy to use and most importantly *safe* abstraction on top of Erlang's built in tracing system. 
->redbug is a tool to interact with the Erlang trace facility. It will instruct the Erlang VM to generate so-called 'trace messages' when certain events (such as a particular function being called) occur. It uses a safe subset of the tracing functionality, and exits if it feels overloaded, e.g. if it gets flooded by trace messages. It runs in the background, collecting trace messages, until it reaches one of its termination criteria (number of messages/file size or elapsed time). The trace messages are either printed (i.e. human readable) to a file or to the screen.... 
+>redbug is a tool to interact with the Erlang trace facility. It will instruct the Erlang VM to generate so-called 'trace messages' when certain events (such as a particular function being called) occur. It uses a safe subset of the tracing functionality, and exits if it feels overloaded, e.g. if it gets flooded by trace messages. It runs in the background, collecting trace messages, until it reaches one of its termination criteria (number of messages/file size or elapsed time). The trace messages are either printed (i.e. human readable) to a file or to the screen....
+
 Redbug currently supports tracing upon one node (local or remote) - it would be very useful if it could be extended or serve as the inspiration for a new tracing library which could provide the same functionality but for an array of Erlang nodes.
 
 **Expected results:** Redbug with multi-node distributed tracing.

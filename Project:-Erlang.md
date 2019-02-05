@@ -17,7 +17,7 @@ Ideas are listed in no particular order. Students providing their own ideas are 
 
 ### Idea #2: Elvis Improvments
 
-[Elvis](https://github.com/inaka/elvis) is the Erlang linter (it's used through [rebar3 lint](https://github.com/project-fifo/rebar3_lint) and also on its own. There is an active developer community ([inaka](https://inaka.github.io) behind it, but there are 50 [open issues](https://github.com/inaka/elvis/issues). The project needs some grooming and several issues must be solved to finally get it to version 1.0.0.
+> [Elvis](https://github.com/inaka/elvis) is the Erlang linter (it's used through [rebar3 lint](https://github.com/project-fifo/rebar3_lint) and also on its own. There is an active developer community ([inaka](https://inaka.github.io) behind it, but there are 50 [open issues](https://github.com/inaka/elvis/issues). The project needs some grooming and several issues must be solved to finally get it to version 1.0.0.
 
 **Expected results:** Elvis 1.0.0.
 

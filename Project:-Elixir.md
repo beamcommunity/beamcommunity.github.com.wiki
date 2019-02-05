@@ -39,9 +39,7 @@ Possible Mentors: Bryan Hunt
 The Erlang tool [cover](http://erlang.org/doc/man/cover.html) can be used to generate code coverage information.
 Several projects have used this tool in order to generate [code coverage](https://en.wikipedia.org/wiki/Code_coverage) information for tests, e.g (alfert/coverex)[https://github.com/alfert/coverex] and (parroty/excoveralls)[https://github.com/parroty/excoveralls]. 
 
-Expected results:
-
-A tool, library, or mix task by which the user could run and use their system in a normal manner - perhaps subjecting it to a barage of integration tests, manual tests, or even put it into production. Then, perhaps a couple of days later, issue a command, and receive a detailed report of unused code.
+Expected results: A tool, library, or mix task by which the user could run and use their system in a normal manner - perhaps subjecting it to a series of integration tests, manual testing, or even put it into production. Then, perhaps a couple of days later, issue a command, and receive a detailed report of unused code.
 
 Knowledge prerequisites: Elixir / mix / cover
 

@@ -50,7 +50,7 @@ The idea is to add and find missing metrics or traces that can be useful to barr
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #4: Improve tooling to debug barrel
+### Idea #5: Improve tooling to debug barrel
 
 Debugging in barrel is still infant and should be improved. When an issue happen the user should be able to send any useful informations to a ticket (operating system, version, traces, logs ...). The idea is to provides to the user the scripts and tool to automate this process.
 

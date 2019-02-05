@@ -6,67 +6,53 @@
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
 
-### Idea #1: Build an Elixir binding
+### Idea #1: Add GraphQL Layer to barrel
 
-Provide a way to manage a barrel database via the Elixir. The binding should offer a "native"
-experience to the Elixir user. 
+Provide a layer to barrel allowing the user to describe, store and query data using GraphQL.
 
-**Expected Result** : an elixir library with its tests 
+**Expected Result** : a working prototype with initial testing
 
-**Knowledge prerequisites**: Knowledge of Elixir
+**Knowledge prerequisites**: basic knowledge of Erlang
 
 Possible Mentors: Benoit Chesneau
 
+### Idea #2: Improve the  documentation of Barrel
 
-### Idea #2: Improved documentation for Barrel
-
-Help us document Barrel and provides some example of uses-cases to our users.
+Help us document Barrel and provides some example of uses-cases to our users using different clients interfaces.
 
 **Expected results**: Documentation: Uses-cases and their examples
+
+**Knowledge prerequisites**: Python, Erlang or Elixir.
+
+Possible Mentors: Benoit Chesneau
+
+### Idea #3: Improve Regression test coverage
+
+The current regression test coverage for Barrel can be improved.
+
+Having good regression tests for such an important project as Barrel is really key to minimizing the chance that any regressions are introduced. 
+
+**Expected results**: Significantly improved code coverage for the Barrel regression test suite,
 
 **Knowledge prerequisites**: Erlang
 
 Possible Mentors: Benoit Chesneau
 
+### Idea #4: Improve Barrel telemetry
 
-### Idea #3: Add quickcheck testing
+Metrics and traces in barrel are very important. They helps the developers and operators to maintain barrel nodes and adapt their infrastructure to their usage.
 
-[QuickCheck](http://www.quviq.com/products/erlang-quickcheck/) is a library for random testing of program properties.
- Testing automatically barrel using quickcheck would help to improve its code quality. 
+The idea is to add and find missing metrics or traces that can be useful to barrel or modify current ones when needed. You will use opencensus, Grafana or prometheus for it.
 
-**Expected results**: automates the testing of the barrel code.
+**Expected results**: Increase the possibilities to instrument barrel by adding new metrics and provide views of them.
 
-**Knowledge prerequisites**: A knowledge or Erlang is required. A license of Quickcheck will be available.
-
-Possible Mentors: Benoit Chesneau
-
-
-### Idea #4: add windows support.
-
-Provides a way to build a Barrel database node for supported Windows platforms.
-
-Expected results: being able to use Barrel on windows.
-
-Knowledge prerequisites: windows build, erlang build using  rebar 3.
+**Knowledge prerequisites**: OpenCensus, Prometheus, basic knowledge of Erlang to add missing metrics or traces.
 
 Possible Mentors: Benoit Chesneau
- 
-### Idea #5: add A GraphQL API to barrel
 
-Barrel can be queried using an RPC api but some users would prefer to use GraphQL to easily access and handle the data.
+### Idea #4: Improve tooling to debug barrel
 
-Expected result: design a GraphQL API and a prototype showing its usage.
+Debugging in barrel is still infant and should be improved. When an issue happen the user should be able to send any useful informations to a ticket (operating system, version, traces, logs ...). The idea is to provides to the user the scripts and tool to automate this process.
 
-**Knowledge prerequisites**: A knowledge or Erlang is required. Also have a look to
-[graphql-erlang](https://github.com/shopgun/graphql-erlang)
+**Expected results**: Provide a tool allowing the user to add automatically or manually any useful informations to a ticket when there is a bug.
 
-### Idea #6: Use RabbitMQ to handle the replication between remotes nodes
-
-Barrel handle by defaults the replication using full TCP or using a websockets. The idea is to dp the replication over RabbitMQ.
-
-Expected result: design the protocol used, choose a library to talk with RabbitMQ and build a prototype with a limited test coverage.
-
-**Knowledge prerequisites**: A knowledge or Erlang is required. 
-
-
-Possible Mentors: Benoit Chesneau

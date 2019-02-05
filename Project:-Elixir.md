@@ -24,6 +24,16 @@ Knowledge prerequisites: Elixir
 
 Possible Mentors: Eric Meadows-Jönsson
 
+### Idea #3: Make BEAM debugger work for Elixir
+
+This Erlang debugger [bug](https://bugs.erlang.org/browse/ERL-359_ has been around for years - it is possible to debug Elixir code but requires a workaround and the GUI doesn't really understand it very well. It would be great for developer UX if the visual debugger worked seamlessly with Elixir code.
+
+Expected results: Make the debugger work 
+
+Knowledge prerequisites: Elixir, Erlang, wxWidgets
+
+Possible Mentors: Bryan Hunt
+
 ### Idea #X: TITLE
 
 Description.

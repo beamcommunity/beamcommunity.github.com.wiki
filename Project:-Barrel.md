@@ -16,17 +16,7 @@ Provide a layer to barrel allowing the user to describe, store and query data us
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #2: Improve the  documentation of Barrel
-
-Help us document Barrel and provides some example of uses-cases to our users using different clients interfaces.
-
-**Expected results**: Documentation: Uses-cases and their examples
-
-**Knowledge prerequisites**: Python, Erlang or Elixir.
-
-Possible Mentors: Benoit Chesneau
-
-### Idea #3: Improve Regression test coverage
+### Idea #2: Improve Regression test coverage
 
 The current regression test coverage for Barrel can be improved.
 
@@ -38,7 +28,7 @@ Having good regression tests for such an important project as Barrel is really k
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #4: Improve Barrel telemetry
+### Idea #3: Improve Barrel telemetry
 
 Metrics and traces in barrel are very important. They helps the developers and operators to maintain barrel nodes and adapt their infrastructure to their usage.
 
@@ -50,7 +40,7 @@ The idea is to add and find missing metrics or traces that can be useful to barr
 
 Possible Mentors: Benoit Chesneau
 
-### Idea #5: Improve tooling to debug barrel
+### Idea #4: Improve tooling to debug barrel
 
 Debugging in barrel is still infant and should be improved. When an issue happen the user should be able to send any useful informations to a ticket (operating system, version, traces, logs ...). The idea is to provides to the user the scripts and tool to automate this process.
 

@@ -9,9 +9,9 @@ In this page, we will list projects (alphabetically) that are participating in t
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.
 * [Erlang proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlang) - Erlang is a programming language used to build massively scalable soft real-time systems with requirements on high availability.
 * [Erlang Lab proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Erlang-Lab) - Erlang Lab can visualise a running Erlang system.
-* [Partisan proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Partisan) - Partisan is the design of an alternative layer for distributed programming and fault testing with Erlang.
 * [MongooseIM proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-MongooseIM) - MongooseIM is a messaging platform with focus on performance and scalability.
-* [Zotonic proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Zotonic) - Zotonic is a high speed, real-time web framework and content management system.
+* [Nerves proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Nerves) - Nerves builds embedded systems using Elixir.
+* [Partisan proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Partisan) - Partisan is the design of an alternative layer for distributed programming and fault testing with Erlang.
 
 The list of projects and results from previous years are available in our archives:
 

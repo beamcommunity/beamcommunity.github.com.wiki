@@ -4,15 +4,19 @@
 
 Ideas are listed in no particular order. Students providing their own ideas are also welcome!
 
-### Idea #1: TITLE
+### Idea #1: Nerves Guides
 
-Description.
+For many, having guides on basic concepts and flow of using Nerves could be very beneficial. We’ll focus on building many smaller sized projects utilizing Nerves and then transcribe that experience into helpful guides for others to reference when starting their own. We’ll also try to use existing Nerves documentation along the way to see what could use a polish there as well. Some example projects we’ll complete during this time are:
+* Communicating over radio using LoRa modules
+* Interacting with various sensors (motion, temperature, water, touch, etc)
+* Controlling an LED matrix
 
-Expected results:
+Expected results: Updated documentation and useful guides
 
-Knowledge prerequisites: Elixir, Raspberry Pi
+Knowledge prerequisites: Elixir
 
-Possible Mentors: Jonathan Carstens, Frank Hunleth
+Possible Mentors: Jon Carstens
+
 
 ### Idea #2: Native Elixir Bluetooth LE Library
                    

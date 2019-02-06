@@ -44,13 +44,3 @@ Expected results: A tool, library, or mix task by which the user could run and u
 Knowledge prerequisites: Elixir / mix / cover
 
 Possible Mentors: Bryan Hunt
-
-### Idea #X: TITLE
-
-Description.
-
-Expected results:
-
-Knowledge prerequisites:
-
-Possible Mentors:

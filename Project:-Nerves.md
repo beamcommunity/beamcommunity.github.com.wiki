@@ -27,3 +27,25 @@ Expected results: An Elixir Bluetooth LE library that works well with Nerves
 Knowledge prerequisites: Elixir, interest in Bluetooth LE
 
 Possible Mentors: Frank Hunleth, TBD
+
+### Idea #3: Wireless Sensors and Components using Nerves, LoRa, and Batteries
+
+Design and build an array of sensors and components that can communicate with a
+central Nerves controller via LoRa radio to send data and receive commands.
+We'll also focus on hardware optimization so that we can run this hardware off
+a simple battery setup for weeks and/or months.
+
+This will be a little open ended to adjust what components we might want to add/exclude,
+but the starting list hardware to build is:
+* Indoor/Outdoor Temperature Sensors
+* Water Detection sensor
+* Voltage Relay
+* Hall Magnetic sensor
+* Motion Detector
+
+Expected results: Clearly documented library and hardware build specs. Updated Nerves documentation and example project.
+
+Knowledge prerequisites: Elixir
+
+Possible Mentors: Jon Carstens
+

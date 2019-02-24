@@ -6,9 +6,9 @@ Antidote is an open-source project that has evolved from the European research p
 
 Additional ideas by students are welcome!
 
-### Idea #1: Tutorial for the Erlang client and support for Elixir
+### Idea #1: Support for Elixir
 
-Antidote offers a number of different bindings for languages. To guide Erlang programmers through the API, we would like to offer instructions for setting up a test cluster and programming a small application that highlights Antidote's features. Further, we want to investigate how we can make Antidote easily accessible to Elixir programmers.
+Antidote offers a number of different bindings for languages, the Erlang binding is the one covering most functionality today. We want to investigate how we can make Antidote easily accessible to Elixir programmers.
 
 **Knowledge prerequisites**: Basic knowledge of Erlang/Elixir
 

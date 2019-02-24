@@ -4,6 +4,7 @@ In this page, we will list projects (alphabetically) that are participating in t
 
 ### Projects:
 
+* [AntidoteDB proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Antidote) - AntidoteDB is a geo-replicated transactional datastore for conflict-free replicated data types.
 * [BarrelDB proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Barrel) - Barrel is a distributed database.
 * [ejabberd proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-ejabberd) - ejabberd is robust, efficient, scalable modular XMPP servers, it is the most largely used server in the world, running both small personal installations and huge scale deployments. Consistently one of the top Erlang projects on Github, contributing for ejabberd give you the chance to get your feature used by millions of users. 
 * [Elixir proposals](https://github.com/beamcommunity/beamcommunity.github.com/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.

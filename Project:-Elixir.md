@@ -59,7 +59,7 @@ The suggested languages are:
 * Javascript
 * CSS
 * [LFE](https://github.com/rvirding/lfe) (Lisp Flavoured Erlang)
-* [Gleam](https://github.com/servo/gleam)
+* [Gleam](https://github.com/lpil/gleam)
 * [Alpaca](https://github.com/gitana/alpaca)
 * [Efene](https://github.com/efene/efene)
 
@@ -67,7 +67,7 @@ Other languages may be added.
 Implementing lexers is relatively time-intensive, and someone working full time for one or two months can probably make impressive progress.
 
 Expected results:
-1. Be able to use ExDoc to document projects written in other BEAM languages (e.g. Erlang, [LFE](https://github.com/rvirding/lfe), [Alpaca](https://github.com/gitana/alpaca), [Gleam](https://github.com/servo/gleam), [Efene](https://github.com/efene/efene), ...). This is now possible as the BEAM provides a standard documentation chunk where language compilers can dump documentation information 
+1. Be able to use ExDoc to document projects written in other BEAM languages (e.g. Erlang, [LFE](https://github.com/rvirding/lfe), [Alpaca](https://github.com/gitana/alpaca), [Gleam](https://github.com/lpil/gleam), [Efene](https://github.com/efene/efene), ...). This is now possible as the BEAM provides a standard documentation chunk where language compilers can dump documentation information 
 2. Make it easy to document projects that deal with the web, by supporting syntax highlighting of the following languages: HTML, Javascript, CSS, HTML+EEx
 
 Knowledge prerequisites: Elixir

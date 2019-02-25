@@ -44,3 +44,32 @@ Expected results: A tool, library, or mix task by which the user could run and u
 Knowledge prerequisites: Elixir / mix / cover
 
 Possible Mentors: Bryan Hunt
+
+### Idea #5: Extend Makeup (the syntax highlighter used by ExDoc) with support for new languages
+
+ExDoc supports syntax highlighting thanks to the [Makeup]() package.
+The way to add support for new language is to write new *lexers* (one lexer per language).
+Currently the only supported language is Elixir.
+
+The goal of this idea is to implement lexers with support for new languages.
+The suggested languages are:
+
+* Erlang (partial lexer already exists)
+* HTML
+* Javascript
+* CSS
+* [LFE](https://github.com/rvirding/lfe) (Lisp Flavoured Erlang)
+* [Gleam](https://github.com/servo/gleam)
+* [Alpaca](https://github.com/gitana/alpaca)
+* [Efene](https://github.com/efene/efene)
+
+Other languages may be added.
+Implementing lexers is relatively time-intensive, and someone working full time for one or two months can probably make impressive progress.
+
+Expected results:
+1. Be able to use ExDoc to document projects written in other BEAM languages (e.g. Erlang, [LFE](https://github.com/rvirding/lfe), [Alpaca](https://github.com/gitana/alpaca), [Gleam](https://github.com/servo/gleam), [Efene](https://github.com/efene/efene), ...). This is now possible as the BEAM provides a standard documentation chunk where language compilers can dump documentation information 
+2. Make it easy to document projects that deal with the web, by supporting syntax highlighting of the following languages: HTML, Javascript, CSS, HTML+EEx
+
+Knowledge prerequisites: Elixir
+
+Mentors: Tiago Barroso (primary mentor), José Valim (backup mentor)
